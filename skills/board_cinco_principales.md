@@ -34,7 +34,7 @@ Bandas: **Nivel 1 ≥ 8,0 · Nivel 2 de 6,0 a 7,9 · Nivel 3 < 6,0.** El puntaje
 
 **Reevaluación quincenal (orden de Sergio, 2026-12-01):** «ese puntaje se reevalúa de acuerdo al desempeño, de manera quincenal». Cada dos semanas TODOS los puntajes se recalculan desde el desempeño del período — el libro mayor de cosas buenas y malas de esa quincena en la matriz — y los niveles y las cadenas se re-derivan del nuevo orden en el mismo acto, con registro fechado de cada cambio. La reevaluación quincenal convive con los recálculos por evento (falla nueva, cuota nueva, ingreso de una IA): el evento mueve el puntaje cuando ocurre; la quincena lo re-mide todo contra el desempeño real.
 
-**Ingreso de una IA nueva (orden de Sergio, 2026-12-01):** «cuando ingrese una nueva inteligencia artificial inmediatamente tienes que escalarla, o sea, darle un puntaje y reacomodarla». En el mismo acto de su alta: pasa la verificación de seis puntos, se le calcula el puntaje con la evidencia de esa verificación y se reacomoda el board — la nueva entra en la banda y en la cadena que su puntaje manda, y las demás se mueven lo que el nuevo orden exija. Ninguna IA nueva queda «en observación» sin puntaje ni lugar. La cobertura cruzada elige siempre a la disponible con el puntaje más alto que tenga la especialidad necesaria: «cualquiera de las otras inteligencias más óptimas puede reemplazarlo» (Sergio, 2026-12-01) — sin importar de qué cadena venga, respetando que ninguna familia se juzgue a sí misma.
+**Ingreso de una IA nueva (orden de Sergio, 2026-12-01):** «cuando ingrese una nueva inteligencia artificial inmediatamente tienes que escalarla, o sea, darle un puntaje y reacomodarla». En el mismo acto de su alta: pasa la verificación de seis puntos, se le calcula el puntaje con la evidencia de esa verificación y se reacomoda el board — la nueva entra en la banda y en la cadena que su puntaje manda, y las demás se mueven lo que el nuevo orden exija. Ninguna IA nueva queda «en observación» sin puntaje ni lugar. **Autoridad provisional (decisión de Sergio, 2026-12-01):** la nueva entra con puntaje, nivel y lugar desde el primer día, pero NO entra en cadenas de arbitraje hasta completar las piezas de prueba que fije el frente — en producción y en cobertura sí opera según su puntaje. La cobertura cruzada elige siempre a la disponible con el puntaje más alto que tenga la especialidad necesaria: «cualquiera de las otras inteligencias más óptimas puede reemplazarlo» (Sergio, 2026-12-01) — sin importar de qué cadena venga, respetando que ninguna familia se juzgue a sí misma.
 
 La evaluación de niveles del board aplica estos criterios con los detalles de fallas, limitaciones, conexiones y créditos de cada IA (matriz del gestor) y re-deriva el armado cuando la evidencia cambia; ningún armado se sostiene contra una medición nueva.
 
@@ -46,24 +46,28 @@ La evaluación de niveles del board aplica estos criterios con los detalles de f
 - **Jarvis tiene dos presencias distintas** (orden de Sergio, 2026-12-01: «lo faltas tú ahí — tu agente… un agente tuyo también va a estar dentro del board»): el **director** fuera de las cinco (gestor y evaluador, como en el mini board) y un **agente Muse dentro del board** (nombre fijado por Sergio, 2026-12-01: «cambia eso que dice tu agente por Muse»), miembro pleno a efectos de puntaje y escala: aparece en la tabla con su puntaje y su nivel, y ocupa en las cadenas el lugar que su puntaje manda, como cualquier otra IA. El agente Muse no juzga la producción del propio Jarvis director: la independencia de familias para juzgar sigue intacta.
 - Solo cuando la cadena y la cobertura cruzada se agotan se escala a Sergio, con las soluciones ya evaluadas (principio general del 2026-11-30).
 
-## Armado inicial (2026-12-01, desde la evidencia verificada del gestor)
+## Armado vigente — v3 (aprobado por Sergio, 2026-12-01: «Apruebo: aplica el armado v3»)
+
+Construido con el análisis del mini board (3/3 aprobar con observaciones) y las decisiones de Sergio del mismo día. **Doble lógica declarada:** la función nombra a las principales; el puntaje ordena los reemplazos y la cobertura.
 
 | Principal (función) | Nivel 1 | Nivel 2 |
 |---|---|---|
 | **Gemini** — producción general; la cuota gratuita más holgada; lee el repo | DeepSeek | Qwen |
-| **ChatGPT** — auditoría adversarial; lee el repo | Claude | Gemini |
-| **Claude** — árbitro final de diseño y piezas de riesgo | ChatGPT | Gemini |
-| **DeepSeek** — razonamiento y código; el gratuito más confiable de la casa; lee el repo | Qwen | MiniMax |
-| **Cohere** — frente por API (única conexión directa que responde) | MiniMax | Mistral |
+| **ChatGPT** — auditoría adversarial; lee el repo | Gemini | DeepSeek |
+| **Claude** — árbitro final de diseño y piezas de riesgo | Gemini | ChatGPT |
+| **DeepSeek** — razonamiento y código; el gratuito más confiable de la casa; lee el repo | Qwen | Muse |
+| **Cohere** — frente por API | Groq (relevo API $0, uso restringido) | Muse |
 
-Pool de cobertura cruzada: Perplexity (solo texto pegado, sin persistencia), Mistral, Qwen y MiniMax según especialidad; NotebookLM solo como biblioteca de fuentes (no ejecuta tareas conversacionales); Grok entra al pool cuando su límite se levante. Asientos eliminados por orden de Sergio (2026-12-01) y fuera de toda cadena: Copilot y GLM. El asiento de Kimi está vacante: su reemplazo entra solo tras pasar la verificación de seis puntos de `gestor_ias_conectores` y ocupa el lugar que la evaluación de niveles le asigne.
+Notas del v3: **Muse sale de la cadena de auditoría** por independencia — sustituye en ejecución, jamás certifica su propio trabajo; queda solo para arbitrajes puntuales sobre piezas ajenas. **Groq** entra por decisión expresa de Sergio como relevo API de la cadena 5, con uso restringido (votos y consultas cortas que suman, bajo el principio de protección de cuota); su verificación de seis puntos y su puntaje son paso previo a su primera operación como relevo. **MiniMax encabeza el pool** para el volumen.
+
+Pool de cobertura cruzada (reserva prioritaria, no límite absoluto — cubre la disponible de mayor puntaje con especialidad acreditada, esté o no en el pool): MiniMax, Perplexity (solo texto pegado, sin persistencia), Mistral y Claude según especialidad; NotebookLM solo como biblioteca de fuentes (no ejecuta tareas conversacionales); Grok entra al pool cuando su límite se levante. **Histéresis quincenal ≥0,30:** en la reevaluación, una cadena solo se reordena si el puntaje nuevo supera al vigente por 0,30 o más — nada de rotar cadenas por ruido. Pendiente con fecha: cerrar la sonda del tope por mensaje de Claude antes del 2026-12-14. Asientos eliminados por orden de Sergio (2026-12-01) y fuera de toda cadena: Copilot y GLM. El asiento de Kimi está vacante: su reemplazo entra solo tras pasar la verificación de seis puntos de `gestor_ias_conectores` y ocupa el lugar que la evaluación de niveles le asigne.
 
 ## El flujo
 
 1. Toda tarea del board se asigna a la principal de su función.
 2. Al primer fallo verificado de la principal, su nivel 1 la reemplaza al 100 % en la misma corrida, con el contexto completo — nunca se espera a la caída (rige la escalera de `provider_quota_contingency_ladder`).
 3. Si el nivel 1 falla, entra el nivel 2 igual.
-4. Si la cadena se agota, cobertura cruzada: el director asigna al reemplazo disponible de otra cadena con la especialidad más cercana, respetando que ninguna familia se juzgue a sí misma.
+4. Si la cadena se agota, cobertura cruzada con precedencia declarada: nivel 1 de otra cadena → nivel 2 → pool por puntaje con especialidad acreditada → Sergio. El director asigna respetando siempre que ninguna familia se juzgue a sí misma.
 5. Cada descenso se registra en la matriz del gestor con fecha y causa; la composición de esta skill se actualiza en el mismo acto cuando un asiento cambia (alta verificada, baja por orden de Sergio o reemplazo votado).
 
 ## Límites
