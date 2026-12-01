@@ -1,6 +1,6 @@
 # Armado v3 — propuesta (2026-12-01)
 
-**Estado: PROPUESTA para aprobación de Sergio. No reemplaza al armado vigente hasta su aprobación expresa.**
+**Estado: APROBADO por Sergio el 2026-12-01 15:41 PT («Apruebo: aplica el armado v3») y APLICADO el mismo día en la skill `board_cinco_principales` («Armado vigente — v3»), en la matriz del gestor y en `flujo-roles-board-v1.md`.**
 
 Base: el bloque «Decisiones de Sergio para el armado v3» de la skill `board_cinco_principales` (decisiones del 2026-12-01 tras el análisis del mini board, 3/3 aprobar con observaciones) + las correcciones consolidadas de la ronda (`acta-mini-board-diseno-cinco-2026-12-01.md`) + los puntajes corregidos (MiniMax 8,13 tras la corrección de su factor Conexión).
 
