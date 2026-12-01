@@ -41,3 +41,9 @@ FRASE-VERIFICACION: Persistence reveals the path — el expediente es la fuente,
 - Pregunta a responder con número: ¿cuántas IAs ADICIONALES de banca hacen falta, y cuáles, para que las activas nunca bajen de doce?
 - Patrón de caídas recurrentes verificado hoy: Grok caído sin restablecimiento · Copilot nunca operó · Mistral topa tras ~7 envíos · Claude cae por ventanas de ~5 h · Kimi se congestiona en picos. En el peor momento de hoy las activas fueron 7 de 12.
 - La banca propuesta debe cumplir los mismos criterios de ingreso (inteligente, buena cuota libre, sin fallas conocidas, familia independiente, operable desde EE. UU., $0, solo texto) y cada nombre debe verificarse antes del alta.
+
+## Adenda 3 — criterio de Sergio: acceso a GitHub (2026-11-30 20:51 PT)
+«Revisa que esos suplentes tengan acceso a GitHub también» · «Que eso lo tomen en cuenta en el board.»
+- Toda candidata de banca debe poder LEER el repositorio del board (cuaderno-de-cocina) y probarlo con la prueba de lectura (citar la FRASE-VERIFICACION y su línea del archivo crudo), como ya hicieron las miembros verificadas.
+- Una candidata cuyo lector no abre las URL del repositorio NO cubre las rondas por repositorio: no cuenta como banca válida para mantener las doce activas, aunque sea inteligente y tenga cuota.
+- Al proponer nombres, cada votante declara si la candidata tiene lectura de GitHub conocida, desconocida o fallida; Jarvis lo verifica en vivo antes de cualquier alta.
