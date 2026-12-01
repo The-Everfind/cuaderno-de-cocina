@@ -9,6 +9,8 @@
 - **Jarvis director/evaluador** — rol externo mantenido: dirige cada ronda y evalúa las respuestas del mini board; no es un voto más.
 - Jarvis (gestor) opera la ronda y asienta el cierre, como en el board completo.
 
+**Principio rector — RAPIDEZ (Sergio, 2026-12-01: «Yo necesito que el mini board sea rápido. Por eso se creó un mini board»):** el mini board existe para decidir rápido, y sus rondas corren SIEMPRE por la vía más rápida de cada asiento — Gemini por su API gratuita (viva desde el 2026-12-01; segundos), Muse interno (instantáneo) y ChatGPT por web con el comando de una línea al repo en su única conversación de trabajo vigente (medido: 2 min). Si una pata se degrada, rige la escalera de reemplazo en la misma ronda — el mini board no espera a nadie.
+
 **Evidencia de la selección (inteligencia primero, con el filtro de créditos de Sergio):**
 - **Gemini** — inteligencia de buque insignia (investigación y contraste del board; titular ya en la consulta inaugural de hoy). Cuota: la más holgada de los originales en el ranking de uso libre verificado de la casa — 17 partes + varias consultas el mismo día sin tope; su cuenta web figura Pro vía Google AI Pro. Ruta: web.
 - **ChatGPT** — inteligencia de buque insignia (auditoría adversarial del board; firmante suplente del JCES; rondas R1–R3). Cuota: sostuvo su distribución completa 18/18 y varias rondas el mismo día sin parada dura; sus topes del plan gratuito son de ventana y de adjuntos (su distribución exigió 3 chats nuevos), no un agotamiento en pocas llamadas. Ruta: web.
