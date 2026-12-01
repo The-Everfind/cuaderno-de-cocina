@@ -1,13 +1,13 @@
 # Índice — mapa completo del repositorio
 
-Actualizado en cada subida. Estado real de cada archivo.
+Actualizado en cada subida. Estado real de cada archivo. Subida total CERRADA el 2026-11-30: 45 skills + sistema del board + expedientes + respuestas + registro.
 
 ## Raíz
 
-- `README.md` — puerta: mapa corto, regla de citación (con la convención de línea), protocolo de deliberación y regla de contenido.
+- `README.md` — puerta: mapa corto, regla de citación (con la convención de línea), protocolo de deliberación, regla de contenido con política de espacio y regla de supersesión (la versión vigente es la de este repo).
 - `indice.md` — este mapa.
 
-## skills/ — el paquete vigente de instrucciones de la casa
+## skills/ — el paquete vigente de instrucciones de la casa (45)
 
 - `skills/amazon_jobs_candidate_portal.md` — subida ✓.
 - `skills/aplicar_lista_siempre.md` — subida ✓.
@@ -29,56 +29,57 @@ Actualizado en cada subida. Estado real de cada archivo.
 - `skills/entrega_unica_sin_duplicados.md` — subida ✓.
 - `skills/escritura_de_skills.md` — subida ✓.
 - `skills/estetica_de_la_casa.md` — subida ✓.
-- `skills/gauntlet_prompt.md` — en subida.
-- `skills/gestor_ias_conectores.md` — en subida.
-- `skills/integridad_normativa.md` — en subida.
-- `skills/job_portal_profile_maintenance.md` — en subida.
-- `skills/job_vacancy_hard_filter.md` — en subida.
-- `skills/linkedin_comment_standards.md` — en subida.
-- `skills/linkedin_verification_circuit_breaker.md` — en subida.
-- `skills/memory_management.md` — en subida.
-- `skills/procedimiento_probado_primero.md` — en subida.
-- `skills/process_token_optimization_audit.md` — en subida.
-- `skills/product_programming.md` — en subida.
-- `skills/propagacion_actualizaciones_skills.md` — en subida.
-- `skills/provider_quota_contingency_ladder.md` — en subida.
-- `skills/recruiter_correspondence_from_strength.md` — en subida.
-- `skills/regresion_y_promocion_de_controles.md` — en subida.
-- `skills/resolucion_auditada_de_bloqueos.md` — en subida.
-- `skills/scheduled_job_rule_sync.md` — en subida.
-- `skills/security_risk_audit.md` — en subida.
-- `skills/social_publishing_spanish_qa.md` — en subida.
-- `skills/social_publishing_standing_authorization.md` — en subida.
-- `skills/solucion_permanente_fallas_ia.md` — en subida.
-- `skills/token_efficient_flow.md` — en subida.
-- `skills/validate_infrastructure_architecture.md` — en subida.
-- `skills/vigilancia_de_silencio.md` — en subida.
-- `skills/windows_safe_optimization.md` — en subida.
+- `skills/gauntlet_prompt.md` — subida ✓.
+- `skills/gestor_ias_conectores.md` — subida ✓ — copia pública SANEADA (ver registro/saneado-2026-11-30.md).
+- `skills/integridad_normativa.md` — subida ✓.
+- `skills/job_portal_profile_maintenance.md` — subida ✓.
+- `skills/job_vacancy_hard_filter.md` — subida ✓.
+- `skills/linkedin_comment_standards.md` — subida ✓.
+- `skills/linkedin_verification_circuit_breaker.md` — subida ✓.
+- `skills/memory_management.md` — subida ✓.
+- `skills/procedimiento_probado_primero.md` — subida ✓.
+- `skills/process_token_optimization_audit.md` — subida ✓.
+- `skills/product_programming.md` — subida ✓.
+- `skills/propagacion_actualizaciones_skills.md` — subida ✓.
+- `skills/provider_quota_contingency_ladder.md` — subida ✓.
+- `skills/recruiter_correspondence_from_strength.md` — subida ✓.
+- `skills/regresion_y_promocion_de_controles.md` — subida ✓.
+- `skills/resolucion_auditada_de_bloqueos.md` — subida ✓.
+- `skills/scheduled_job_rule_sync.md` — subida ✓.
+- `skills/security_risk_audit.md` — subida ✓.
+- `skills/social_publishing_spanish_qa.md` — subida ✓.
+- `skills/social_publishing_standing_authorization.md` — subida ✓.
+- `skills/solucion_permanente_fallas_ia.md` — subida ✓.
+- `skills/token_efficient_flow.md` — subida ✓.
+- `skills/validate_infrastructure_architecture.md` — subida ✓.
+- `skills/vigilancia_de_silencio.md` — subida ✓.
+- `skills/windows_safe_optimization.md` — subida ✓ — copia pública SANEADA (ver registro/saneado-2026-11-30.md).
 
 ## board/ — sistema y matriz del board
 
-- `board/sistema-board-v1.md` — en subida (migración desde la carpeta inicial).
-- `board/catalogo-enrutamiento-v1.md` — en subida.
-- `board/flujo-roles-board-v1.md` — en subida.
-- `board/plan-contingencia-board-v1.md` — en subida.
+- `board/sistema-board-v1.md` — subida ✓.
+- `board/catalogo-enrutamiento-v1.md` — subida ✓.
+- `board/flujo-roles-board-v1.md` — subida ✓.
+- `board/plan-contingencia-board-v1.md` — subida ✓.
 
 ## expedientes/
 
-- `expedientes/prueba-lectura-2026-11-30.md` — expediente de la prueba de lectura directa. Estado: SUPERADA (Qwen ✓ exacta · Gemini ✓ exacta · Claude ✓ exacta · DeepSeek ✓ frase exacta, línea −1 · ChatGPT ✓ frase exacta, línea −2 · Perplexity ✗ su lector no obtuvo el contenido · Kimi pendiente por congestión · Grok pendiente por límite).
-- `expedientes/reorganizacion-roles.md` — expediente vivo de la ronda de reorganización de roles, en subida.
+- `expedientes/prueba-lectura-2026-11-30.md` — prueba de lectura directa. Estado: SUPERADA (Qwen ✓ · Gemini ✓ · Claude ✓ — exactas; DeepSeek ✓ línea −1 · ChatGPT ✓ línea −2; Perplexity ✗ su lector no obtuvo el contenido; Kimi y Grok pendientes por límites de sus planes).
+- `expedientes/reorganizacion-roles.md` — expediente vivo de la ronda de reorganización de roles. Subido ✓.
 
 ## respuestas/ — una por IA y ronda
 
 - `respuestas/README.md` — qué vive en esta carpeta.
-- `respuestas/qwen-prueba-lectura-2026-11-30.md` — ✓ verificada exacta.
-- `respuestas/gemini-prueba-lectura-2026-11-30.md` — ✓ verificada exacta.
-- `respuestas/claude-prueba-lectura-2026-11-30.md` — ✓ verificada exacta (transcrita por Jarvis; Claude no escribe en el repo).
-- `respuestas/deepseek-prueba-lectura-2026-11-30.md` — ✓ frase exacta, línea corrida por uno.
-- `respuestas/chatgpt-prueba-lectura-2026-11-30.md` — ✓ frase exacta, línea corrida por dos.
-- `respuestas/perplexity-prueba-lectura-2026-11-30.md` — ✗ no logró leer (su lector no obtuvo contenido).
-- `respuestas/kimi-prueba-lectura-2026-11-30.md` — intento bloqueado por congestión; reintento pendiente.
+- `respuestas/qwen-prueba-lectura-2026-11-30.md` — ✓ exacta.
+- `respuestas/gemini-prueba-lectura-2026-11-30.md` — ✓ exacta.
+- `respuestas/claude-prueba-lectura-2026-11-30.md` — ✓ exacta (transcrita por Jarvis; Claude no escribe en el repo).
+- `respuestas/deepseek-prueba-lectura-2026-11-30.md` — ✓ frase exacta, línea −1.
+- `respuestas/chatgpt-prueba-lectura-2026-11-30.md` — ✓ frase exacta, línea −2.
+- `respuestas/perplexity-prueba-lectura-2026-11-30.md` — ✗ no logró leer.
+- `respuestas/kimi-prueba-lectura-2026-11-30.md` — bloqueada por congestión; reintento pendiente.
 - `respuestas/notebooklm-ingesta-2026-11-30.md` — repo ingerido como fuente 33 de su cuaderno.
 
 ## registro/
 
 - `registro/lecturas-verificadas.md` — bitácora de lecturas: quién leyó, qué archivo, qué línea, cuándo.
+- `registro/saneado-2026-11-30.md` — qué se quitó de las copias públicas del gestor y de windows_safe_optimization, y por qué.
