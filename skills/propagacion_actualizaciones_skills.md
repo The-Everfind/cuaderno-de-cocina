@@ -24,7 +24,7 @@ Cuando Sergio dice «compártelo al board», «úsalo con el board» o cualquier
 
 - La unidad de toda actualización es LA SKILL CAMBIADA, COMPLETA: su versión nueva entera — nunca el paquete de todas las skills y nunca deltas ni fragmentos (Sergio, 2026-12-01: los deltas se descartan, producen problemas de acoples entre copias).
 - Toda actualización se publica PRIMERO en el repositorio «cuaderno-de-cocina» — la skill completa nueva — y se verifica ahí: la versión vigente es la del repo, y ningún aviso a las IAs sale antes.
-- A cada IA que puede leer el repo se le manda SOLO el comando: «cambié esta skill, actualízala», con la URL de esa skill. Sin texto. El paquete por partes queda solo para el alta inicial de un asiento.
+- A cada IA que puede leer el repo se le manda SOLO el comando: «cambié esta skill, actualízala», con la URL de esa skill. Sin texto. El paquete por partes queda solo para el alta inicial de un asiento: la primera corrida de una IA nueva recibe TODAS las skills completas; desde ahí, solo las actualizaciones, cada una por skill completa.
 - A la IA que no puede leer el repo (Perplexity, verificado: su lector no abre URLs) se le manda LA SKILL COMPLETA NUEVA — solo la que cambió — cada vez que cambie. Es su modo de persistencia (paso 5).
 
 ## Relevo bloqueado por tamaño o por marca de seguridad: se parte (orden de Sergio, 2026-11-30)
