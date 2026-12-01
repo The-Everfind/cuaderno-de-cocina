@@ -1,0 +1,73 @@
+# Board de cinco principales — cada principal con reemplazo de nivel 1, reemplazo de nivel 2 y cobertura cruzada
+
+La estructura vigente del board: CINCO inteligencias artificiales principales, cada una con su reemplazo de nivel 1 y su reemplazo de nivel 2, y cobertura cruzada entre cadenas cuando una cadena se agota — p. ej. «¿cómo queda armado el board?» o «¿quién cubre si falla esta IA?». NO usar para la ficha individual de cada IA (rige `gestor_ias_conectores`, que guarda la matriz viva) ni para distribuir data (rige `distribucion_optima_al_board`).
+
+## La regla (orden de Sergio, 2026-12-01, llamada)
+
+«El board va a estar formado por cinco inteligencias artificiales principales. Cada inteligencia artificial principal va a tener un reemplazo de nivel uno y un reemplazo de nivel dos.» Y la cobertura: «si el segundo reemplazo falla, el reemplazo de otra inteligencia artificial puede acudir para reemplazarlo.»
+
+## Criterios de nivel (orden de Sergio, 2026-12-01, llamada)
+
+El nivel de cada IA lo fijan estos criterios, medidos con la evidencia verificada de la casa:
+
+- **Nivel 1:** «las más eficientes, las más inteligentes, las que tienen un tope más alto de uso gratuito — esas son de nivel uno». De aquí salen las principales.
+- **Nivel 2:** «las que fallan menos, tienen una cuota un poquito más acotada y que puedan servir para reemplazar a la de nivel uno».
+- **Nivel 3:** «las que ya fallan un poco más, tienen cuotas más pequeñas y son menos inteligentes» — y en su primera formulación: «las que más fallan, esas van como tercer nivel». Es el fondo del sistema: quedan como último recurso, detrás de todas las cadenas; la cobertura cruzada se sirve de este nivel solo cuando una cadena se agotó.
+
+El gradiente es uno solo y baja parejo: al descender de nivel bajan la inteligencia y la cuota gratuita, y suben las fallas.
+
+## Escala de puntajes (orden de Sergio, 2026-12-01, llamada: «tienes que tener un sistema de evaluación de puntajes de cuál es mejor, cuál es peor»)
+
+Cada IA tiene UN puntaje, calculado desde la evidencia verificada de la matriz del gestor — nunca desde un ranking externo solo — con cinco factores de 0 a 10:
+
+| Factor | Peso | Qué mide |
+|---|---|---|
+| Inteligencia | 30 % | Calidad verificada: ranking de Arena y veredictos de la casa |
+| Cuota gratuita utilizable | 25 % | El tope real de uso gratuito (llamadas/tokens por día o mes) |
+| Confiabilidad | 25 % | El inverso de sus fallas: congestión, bloqueos, silencios, rebotes |
+| Conexión | 10 % | API directa que responde > lee el repo > solo texto pegado |
+| Tope por mensaje | 10 % | El bloque máximo que acepta en un envío |
+
+**Mecánica del puntaje (Sergio, 2026-12-01):** «asignar un puntaje por cada cosa buena y por cada cosa mala que tenga cada IA, y al final van a tener un puntaje y van a ser evaluadas y escaladas — ahí vas a determinar cuáles son de nivel uno, nivel dos, nivel tres». Cada factor se puntúa como un libro mayor de su evidencia en la matriz: cada rasgo bueno verificado SUMA y cada rasgo malo verificado RESTA (una distribución cerrada sin incidentes suma; un episodio de congestión, un bloqueo o un silencio resta), y el saldo de cada factor se normaliza a 0–10 antes de aplicar los pesos. El puntaje final ordena la escala completa del board, y el nivel de cada IA sale de su puntaje final por las bandas — no se asigna a ojo ni por antigüedad.
+
+Bandas: **Nivel 1 ≥ 8,0 · Nivel 2 de 6,0 a 7,9 · Nivel 3 < 6,0.** El puntaje se recalcula cuando la evidencia cambia (una falla nueva, una cuota nueva, una verificación de seis puntos) y cada recálculo se registra con fecha en la matriz.
+
+**Reevaluación quincenal (orden de Sergio, 2026-12-01):** «ese puntaje se reevalúa de acuerdo al desempeño, de manera quincenal». Cada dos semanas TODOS los puntajes se recalculan desde el desempeño del período — el libro mayor de cosas buenas y malas de esa quincena en la matriz — y los niveles y las cadenas se re-derivan del nuevo orden en el mismo acto, con registro fechado de cada cambio. La reevaluación quincenal convive con los recálculos por evento (falla nueva, cuota nueva, ingreso de una IA): el evento mueve el puntaje cuando ocurre; la quincena lo re-mide todo contra el desempeño real.
+
+**Ingreso de una IA nueva (orden de Sergio, 2026-12-01):** «cuando ingrese una nueva inteligencia artificial inmediatamente tienes que escalarla, o sea, darle un puntaje y reacomodarla». En el mismo acto de su alta: pasa la verificación de seis puntos, se le calcula el puntaje con la evidencia de esa verificación y se reacomoda el board — la nueva entra en la banda y en la cadena que su puntaje manda, y las demás se mueven lo que el nuevo orden exija. Ninguna IA nueva queda «en observación» sin puntaje ni lugar. La cobertura cruzada elige siempre a la disponible con el puntaje más alto que tenga la especialidad necesaria: «cualquiera de las otras inteligencias más óptimas puede reemplazarlo» (Sergio, 2026-12-01) — sin importar de qué cadena venga, respetando que ninguna familia se juzgue a sí misma.
+
+La evaluación de niveles del board aplica estos criterios con los detalles de fallas, limitaciones, conexiones y créditos de cada IA (matriz del gestor) y re-deriva el armado cuando la evidencia cambia; ningún armado se sostiene contra una medición nueva.
+
+## La estructura
+
+- **Cinco principales**, elegidas por función y por evidencia verificada de la casa (calidad × disponibilidad × cuota utilizable), no por ranking externo solo.
+- **Cada principal tiene su cadena**: reemplazo de nivel 1 (entra al primer fallo, al 100 %, en la misma corrida) y reemplazo de nivel 2 (entra si el nivel 1 también falla).
+- **Cobertura cruzada**: si la cadena completa falla (principal + nivel 1 + nivel 2), acude un reemplazo de OTRA cadena con la especialidad necesaria. Las cadenas son órdenes de prioridad sobre un pool compartido: una misma IA puede ser reemplazo en más de una cadena.
+- **Jarvis tiene dos presencias distintas** (orden de Sergio, 2026-12-01: «lo faltas tú ahí — tu agente… un agente tuyo también va a estar dentro del board»): el **director** fuera de las cinco (gestor y evaluador, como en el mini board) y un **agente Muse dentro del board** (nombre fijado por Sergio, 2026-12-01: «cambia eso que dice tu agente por Muse»), miembro pleno a efectos de puntaje y escala: aparece en la tabla con su puntaje y su nivel, y ocupa en las cadenas el lugar que su puntaje manda, como cualquier otra IA. El agente Muse no juzga la producción del propio Jarvis director: la independencia de familias para juzgar sigue intacta.
+- Solo cuando la cadena y la cobertura cruzada se agotan se escala a Sergio, con las soluciones ya evaluadas (principio general del 2026-11-30).
+
+## Armado inicial (2026-12-01, desde la evidencia verificada del gestor)
+
+| Principal (función) | Nivel 1 | Nivel 2 |
+|---|---|---|
+| **Gemini** — producción general; la cuota gratuita más holgada; lee el repo | DeepSeek | Qwen |
+| **ChatGPT** — auditoría adversarial; lee el repo | Claude | Gemini |
+| **Claude** — árbitro final de diseño y piezas de riesgo | ChatGPT | Gemini |
+| **DeepSeek** — razonamiento y código; el gratuito más confiable de la casa; lee el repo | Qwen | MiniMax |
+| **Cohere** — frente por API (única conexión directa que responde) | MiniMax | Mistral |
+
+Pool de cobertura cruzada: Perplexity (solo texto pegado, sin persistencia), Mistral, Qwen y MiniMax según especialidad; NotebookLM solo como biblioteca de fuentes (no ejecuta tareas conversacionales); Grok entra al pool cuando su límite se levante. Asientos eliminados por orden de Sergio (2026-12-01) y fuera de toda cadena: Copilot y GLM. El asiento de Kimi está vacante: su reemplazo entra solo tras pasar la verificación de seis puntos de `gestor_ias_conectores` y ocupa el lugar que la evaluación de niveles le asigne.
+
+## El flujo
+
+1. Toda tarea del board se asigna a la principal de su función.
+2. Al primer fallo verificado de la principal, su nivel 1 la reemplaza al 100 % en la misma corrida, con el contexto completo — nunca se espera a la caída (rige la escalera de `provider_quota_contingency_ladder`).
+3. Si el nivel 1 falla, entra el nivel 2 igual.
+4. Si la cadena se agota, cobertura cruzada: el director asigna al reemplazo disponible de otra cadena con la especialidad más cercana, respetando que ninguna familia se juzgue a sí misma.
+5. Cada descenso se registra en la matriz del gestor con fecha y causa; la composición de esta skill se actualiza en el mismo acto cuando un asiento cambia (alta verificada, baja por orden de Sergio o reemplazo votado).
+
+## Límites
+
+- La ficha viva de cada IA (cuota, estado, errores) vive en `gestor_ias_conectores`; esta skill fija la estructura y el flujo, y cita la matriz sin reimprimirla.
+- Ningún asiento entra a una cadena sin pasar la verificación de seis puntos (acceso gratuito · API · lectura de GitHub · límite de uso · tope por mensaje · mejor comunicación con el repo).
+- La estructura no anula los niveles por modo de acceso del gestor (FRENTE / penúltimo / último recurso): ordenan el uso dentro de cada cadena.
