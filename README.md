@@ -37,3 +37,5 @@ Política de espacio: solo TEXTO. Nada de binarios ni adjuntos pesados; los anex
 ## Regla de supersesión
 
 La versión vigente de cada skill es la de este repositorio. Cualquier copia recibida antes por otro canal (distribuciones por partes, mensajes, cuadernos) queda SUPERADA: si una copia vieja contradice al repo, manda el repo, y todo trabajo nuevo se lee desde aquí.
+
+**Regla de cita (veredicto del board, 2026-11-30):** toda cita a un expediente se entrega con la URL cruda (raw) fijada al commit, nunca la vista HTML de GitHub ni la rama main; cada expediente lleva su frase ancla de verificación.
