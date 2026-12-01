@@ -26,6 +26,7 @@ Cuando Sergio dice «compártelo al board», «úsalo con el board» o cualquier
 - Toda actualización se publica PRIMERO en el repositorio «cuaderno-de-cocina» — la skill completa nueva — y se verifica ahí: la versión vigente es la del repo, y ningún aviso a las IAs sale antes.
 - A cada IA que puede leer el repo se le manda SOLO el comando: «cambié esta skill, actualízala», con la URL de esa skill. Sin texto. El paquete por partes queda solo para el alta inicial de un asiento: la primera corrida de una IA nueva recibe TODAS las skills completas; desde ahí, solo las actualizaciones, cada una por skill completa.
 - A la IA que no puede leer el repo (Perplexity, verificado: su lector no abre URLs) se le manda LA SKILL COMPLETA NUEVA — solo la que cambió — cada vez que cambie. Es su modo de persistencia (paso 5).
+- Al entregar texto (alta inicial o la skill completa a quien no lee el repo): en el momento de enviar, averiguar el tope de escritura por mensaje de ESE destino y armar la MENOR cantidad de bloques que ese tope permita. No se averigua antes ni por separado: es parte del acto de enviar.
 
 ## Relevo bloqueado por tamaño o por marca de seguridad: se parte (orden de Sergio, 2026-11-30)
 
