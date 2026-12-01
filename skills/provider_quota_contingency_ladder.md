@@ -68,6 +68,13 @@
 - Ninguna tarea puede quedar estacionada con un faltante del tipo «firma de Claude cuando vuelva» o «retoma a la hora X»: ese faltante es una mala aplicación de esta skill. El frente se cierra con el suplente y el tablero se actualiza en el mismo acto.
 - Precedente (2026-11-30): la tarea «Claude — partes 5 a 18 y firma de la convergencia JCES» quedó en 35 % esperando la firma definitiva de Claude horas después de vencido su límite; Sergio lo detectó en el tablero y fijó esta regla. La firma suplente de ChatGPT (FIRMO CON OBSERVACIONES) quedó como cierre definitivo del JCES.
 
+### Paso final de la escalera — reemplazar o excluir, en ese orden (orden de Sergio, 2026-12-01)
+
+- **Orden fijo: (1) REEMPLAZAR** al 100 % por el siguiente nivel (rige el principio general) **; (2) si no es reemplazable** — sin alternativa verificada para ese rol, o el rol exige a esa IA en concreto — **EXCLUIRLA de la operación**: sale del quórum, de los votos esperados y de toda ruta crítica, y la corrida cierra sin ella.
+- **Nunca se espera eternamente a una IA que no responde**: ningún asiento queda «en búsqueda» indefinida ni ninguna tarea estacionada «a la espera de» una caída; la decisión se registra en el expediente (IA, rol, paso, causa, hora).
+- La exclusión es de la OPERACIÓN, no baja del asiento (convive con «ninguna IA se elimina», 2026-12-01): la IA vuelve cuando responda; mientras tanto no bloquea.
+- Precedente: el asiento de Copilot quedó detenido porque su veredicto dependía de su propia respuesta, que nunca llegó; Sergio ordenó cerrar esa lógica.
+
 ## Qué NO hacer
 
 - No guardar una pieza lista para el siguiente corte ni reprogramarla: rige §3 (sale inmediatamente en cuanto está lista y certificada).
@@ -79,6 +86,7 @@
 - No reintentar en ráfaga contra un 429 o una cuota agotada.
 - No presentar como «plan» una ruta sin evidencia en vivo de hoy.
 - No bajar el listón de certificación porque el auditor sea sustituto: doble confirmación e inspección propia son la forma de mantenerlo, no de relajarlo.
+- No estacionar una tarea, ronda o cierre «a la espera de» una IA caída ni dejar un asiento «en búsqueda» indefinida: rige el paso final de la escalera — reemplazar y, si no es reemplazable, excluir.
 
 ## Available connectors
 
