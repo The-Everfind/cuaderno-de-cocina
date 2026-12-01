@@ -1,0 +1,40 @@
+# Escritura de skills — la forma más eficiente de escribir instrucciones de skills
+
+Toda skill de la casa se escribe, se enmienda y se revisa con esta receta — se activa CADA VEZ que Sergio ordena una skill o que un encargo crea, toca o evalúa el texto de una skill, sin que él tenga que pedirla — p. ej. «créame una skill para esto» o «esa skill quedó larga, reescríbela». NO usar para escribir documentos, prompts de encargo ni textos para Sergio (rigen sus formatos y el brief de seis bloques de `aplicar_lista_siempre`): esta receta gobierna solo el texto de las skills.
+
+## La regla (orden de Sergio, 2026-11-29: «usa eso como skill, intégralo cada vez que te diga un skill»)
+
+La forma más eficiente de escribir una skill es el menor texto que opera igual, con la descripción haciendo el trabajo de activación: una skill bien escrita se invoca sola en el momento correcto, manda conductas verificables y no carga ni una línea que no cambie una conducta.
+
+## La receta (8 puntos)
+
+1. **La descripción activa.** Una frase con tres datos: qué hace la skill, cuándo SÍ se usa y cuándo NO — máximo 1.024 caracteres, con un ejemplo de activación y uno de no-activación. Si la descripción falla, la skill se invoca mal o no se invoca.
+2. **El cuerpo en tres bloques, en orden: regla → pasos → límites.** La regla en una línea, con su orden y su fecha. Los pasos numerados, una idea por línea, sin prosa conectiva. Los límites al final: qué no reemplaza, qué no toca, qué queda fuera.
+3. **Clasifica antes de escribir.** Cada bloque es norma (manda una conducta), dato (cifra, fecha, límite), precedente (fundamenta la norma) o narración (cuenta sin mandar). Entran los tres primeros; la narración no entra, y el precedente entra en una línea solo si fundamenta una norma viva.
+4. **Cita, no reimprimas.** Lo que ya vive en otra skill o en un documento canónico se cita por su nombre o su ruta, nunca se copia: cada copia es un duplicado futuro que habrá que reconciliar (precedente: el «41 criterios» que sobrevivió en cinco conectores tras la enmienda 42/12).
+5. **Lo determinista va en script, no en prosa.** Conteos, verificaciones mecánicas y compuertas comprobables se escriben como script o como comprobación numerada, no como párrafo que un modelo interpreta a su manera.
+6. **Las órdenes de Sergio que fijan una regla quedan VERBATIM.** Nunca parafraseadas: la cita textual es la norma; la redacción de Jarvis es solo el andamiaje.
+7. **La prueba es la operatividad, no el tamaño.** Lista de ida y vuelta: cada conducta de la versión anterior tiene su línea en la nueva; si falta una, no es eficiencia, es pérdida, y se restaura. Toda skill nueva o tocada pasa su test de activación fechado en `~/workspace/mecanismo-aplicacion/pruebas-activacion-skills.md`.
+8. **Reemplazo en el mismo sitio y propagación en el mismo acto.** La versión nueva sustituye a la vieja en su archivo — una sola versión vigente por regla — y se distribuye al panel y a los conectores en la misma pasada, por `propagacion_actualizaciones_skills`.
+
+## Procedencia de toda norma (ajuste 17, 2026-11-29)
+
+Toda norma lleva su procedencia escrita: **orden de Sergio, con fecha y cita**, o **propuesta de Jarvis**. Una norma de Jarvis no se declara absoluta ni se atribuye a la casa sin una orden de Sergio que la ratifique. Al escribir o enmendar una skill, cada prohibición y cada bloqueante queda con su procedencia en el texto o en su precedente citado; `integridad_normativa` verifica que ninguna prohibición ni bloqueante quede sin procedencia. (Origen: el «prohibido absoluto» de FOTO-04 figuraba como norma de la casa sin orden de Sergio que lo fijara — Sergio: «Ese no he sido yo».)
+
+## Integración permanente
+
+- Todo encargo de skill — crear, enmendar, reescribir, auditar — corre esta receta ANTES de tocar el texto y la cierra con los puntos 7 y 8.
+- **Set fijo de conducta** (destilado de «Smarter with AI — 12 Claude Cheat Sheets», pág. 4, aplicado por orden de Sergio, 2026-11-29): toda skill nueva o enmendada se prueba con cuatro casos — limpio, desordenado, incompleto y contradictorio — y el set se re-corre tras cada cambio de su texto; un caso que exponga una conversión de sugerencia en compromiso o un dueño asignado sin confirmar reprueba el texto de la skill, no el caso.
+- La pasada de compresión sobre textos ya escritos la ejecuta `compresion_de_instrucciones`, que es el punto 3 y el punto 7 de esta receta aplicados a lo existente; la autoría de texto nuevo es de esta skill.
+- La ingeniería de instrucciones de encargos (spec y brief) sigue en `aplicar_lista_siempre`; su nota de autoría de skills apunta aquí.
+
+## Precedentes
+
+- **Compresión total (2026-11-29) — PRECEDENTE CORREGIDO el 2026-11-30:** se retira la afirmación original «sin perder ni una conducta», **contradicha por la falla 16** (una pasada de compresión alteró tres normas en una skill y la verificación del productor la declaró limpia) **y por los 7 hallazgos de la regresión** del script de protección. Lo verificado es lo contrario: la compresión sin protección perdía conductas; la protección v2 (opción B, regresión 7/7) es la condición que la hizo reactivable, y solo sobre narración.
+- **La base vieja en los cinco conectores (2026-11-29):** el costo de reimprimir en vez de citar: una enmienda distribuida al panel mientras cinco documentos operaban con la versión anterior.
+
+## Límites
+
+- No reemplaza a `compresion_de_instrucciones` (la pasada sobre lo existente) ni a `propagacion_actualizaciones_skills` (la distribución): esta skill fija la FORMA de escribir; aquellas ejecutan su parte y se citan, no se duplican.
+- Ninguna eficiencia de forma baja un listón, borra un precedente fundacional ni suaviza una prohibición.
+- La receta no se aplica a los textos que Sergio lee: documentos, propuestas y traducciones rigen por sus formatos de entrega.
