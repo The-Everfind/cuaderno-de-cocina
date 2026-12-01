@@ -1,43 +1,62 @@
-# Acta — Evaluación de niveles del board (2026-12-01) · PARCIAL, ronda en curso
+# Acta — Ronda de niveles del board (2026-12-01)
 
-Expediente: `expedientes/consulta-niveles-board-2026-12-01.md` (publicado y verificado por el barrido el 2026-12-01 01:03 PT).
-Nota de cita: la URL cruda fijada a commit no pudo construirse en esta corrida (la API de commits y la página del archivo devolvieron error de lectura); se trabajó con la URL cruda de la rama `main`, cuyo contenido coincide con el verificado por el barrido al subir el expediente.
+Expediente: consulta-niveles-board-2026-12-01.md (commit fe23c0cf404910e929bcbe85fb2106dfe6090d6a)
+FRASE-VERIFICACION: «Los niveles ordenan el uso, no la permanencia — cada asiento se evalúa con su evidencia.»
 
-## Votos recibidos (1)
+Votos recibidos: 10 de 13 despachados — Cohere (API, ya publicado), Gemini, ChatGPT, Claude, DeepSeek, Qwen, NotebookLM, MiniMax, GLM web (cobertura de su API sin voto por timeout) y Perplexity (texto pegado, excepción aprobada).
+Sin voto: Mistral (límite), Kimi (congestión), Grok (bloqueo del sitio). Copilot no se intentó (canal inoperante, orden de no forzarlo).
 
-### Cohere — por API (command-a-03-2025), con cita exacta de la FRASE-VERIFICACION
+## Tabla de niveles por asiento (voto de cada IA y nivel resultante por convergencia)
 
-| Asiento | Nivel |
-|---|---|
-| GEMINI | 2 |
-| CHATGPT | 2 |
-| DEEPSEEK | 1 |
-| QWEN | 1 |
-| CLAUDE | 2 |
-| NOTEBOOKLM | 2 |
-| PERPLEXITY | 2 |
-| COHERE | 1 |
-| GLM | 2 |
-| MINIMAX | 2 |
-| MISTRAL | 3 |
-| GROK | 3 |
-| KIMI | 3 |
-| COPILOT | 3 |
+| Asiento | Cohere | Gemini | ChatGPT | Claude | DeepSeek | Qwen | NotebookLM | MiniMax | GLM web | Perplexity | RESULTANTE |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| GEMINI | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 1 | **1** (7×1, 3×2) |
+| CHATGPT | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | **2** (unánime) |
+| DEEPSEEK | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | **1** (unánime) |
+| QWEN | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | **1** (unánime) |
+| CLAUDE | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | **2** (unánime) |
+| NOTEBOOKLM | 2 | 1 | 2 | 2 | 2 | 1 | 1 | 2 | 2 | 1 | **2** (6×2, 4×1) |
+| PERPLEXITY | 2 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 2 | 2 | **2** (9×2, 1×3) |
+| COHERE | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | **1** (9×1, 1×2) — con reserva repetida: ver desacuerdos |
+| GLM | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | **2** (unánime) |
+| MINIMAX | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | **2** (unánime) |
+| MISTRAL | 3 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 2 | 2 | **2** (6×2, 4×3) — dividido |
+| GROK | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | **3** (unánime) |
+| KIMI | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | **3** (unánime) |
+| COPILOT | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | **3** (unánime) |
 
-Titulares que propone: Investigación QWEN (contingencias GEMINI, DEEPSEEK) · Auditoría adversarial CHATGPT (GEMINI, CLAUDE) · Arbitraje CLAUDE (MINIMAX, GLM) · Código/razonamiento DEEPSEEK (COHERE, QWEN) · Síntesis/contexto largo KIMI (NOTEBOOKLM, PERPLEXITY) · Textos cortos GLM (MISTRAL, QWEN) · Referencia de skills NOTEBOOKLM (PERPLEXITY, GEMINI).
-Desacuerdo declarado de Cohere: GLM debería ser Nivel 1, no 2 — su congestión inicial es observacional, no recurrente, y su lectura del repo es exacta.
-Confianza declarada: 95.
-Respuesta íntegra: `respuestas/niveles-cohere-2026-12-01.md`.
+## Titulares y contingencias por especialidad — resultantes por convergencia
 
-## Nivel resultante por convergencia
+| Especialidad | Titular | Contingencia 1 | Contingencia 2 |
+|---|---|---|---|
+| Investigación | GEMINI | QWEN | PERPLEXITY |
+| Auditoría adversarial | CHATGPT | GEMINI | DEEPSEEK |
+| Arbitraje | CLAUDE | MINIMAX | GEMINI |
+| Código / razonamiento | DEEPSEEK | QWEN | GLM |
+| Síntesis / contexto largo | QWEN (operativo; KIMI es la especialidad nominal pero N3) | DEEPSEEK | GEMINI |
+| Textos cortos | GLM | MISTRAL | COHERE |
+| Referencia de skills | NOTEBOOKLM | QWEN | DEEPSEEK |
 
-PENDIENTE: con un solo voto no hay convergencia. La tabla resultante se asienta cuando entren los votos de navegador.
+## Desacuerdos declarados
 
-## Asientos sin voto y su causa
+- Cohere (Gemini, Claude, NotebookLM, GLM web): su N1 es frágil en la práctica — llave de prueba de 1.000 llamadas/mes (~33/día), web que no abre URL y (Claude) posible restricción de términos de prueba a uso no productivo por verificar; en la práctica operaría como N2 / titular provisional.
+- Perplexity: Cohere en N2 por cuota corta frente a su propio volumen sin tope en N2.
+- ChatGPT: MiniMax merecería N1 mientras sus créditos diarios estén disponibles.
+- DeepSeek y Cohere: GLM rendiría como N1; su único 429 fue congestión puntual en observación, no fricción estructural.
+- Qwen: Kimi en N3 deja síntesis/contexto largo sin titular operativo; debería mantenerse en N2 por cobertura funcional.
+- MiniMax y Perplexity: Gemini en la práctica es N2 — sin API gratuita usable y con cortes en respuestas largas (Perplexity: queda fuera de flujos automáticos).
+- Claude (adicional): conflicto regla 4/5 en su autoevaluación; NotebookLM y Gemini comparten familia Google y no pueden ser titular+contingencia en la misma fila; concentración de puestos en Gemini/Qwen/DeepSeek.
 
-- GLM — su único intento por API no devolvió respuesta (tiempo de espera agotado; segundo incidente de disponibilidad de su API en la jornada, tras el 429/1305 del alta). Sin reintento en caliente. Cobertura prevista: su web (chat.z.ai) en tarea de navegador, pendiente de delegación. Registro: `respuestas/niveles-glm-2026-12-01.md`.
-- COPILOT — invitado, canal inoperante: 0 envíos logrados por la verificación humana de un tercero; el dueño ordenó no forzarlo. No se intentó.
-- GEMINI · CHATGPT · CLAUDE · DEEPSEEK · QWEN · NOTEBOOKLM · MINIMAX · MISTRAL — su vía es tarea de navegador (URL del expediente + instrucción breve; a NotebookLM se le agrega el expediente como fuente). Pendientes de delegación al agente con navegador.
-- PERPLEXITY — excepción vigente: recibe el TEXTO completo del expediente pegado en su sesión web. Pendiente de delegación al agente con navegador.
-- KIMI — un intento por su web; si rebota por congestión queda «sin voto por congestión», sin forzar. Pendiente de delegación al agente con navegador.
-- GROK — un intento por su web; si sigue bloqueado por su límite queda «sin voto por límite», sin forzar. Pendiente de delegación al agente con navegador.
+## Sin voto, con causa
+
+- MISTRAL — sin voto por límite: un intento (01:41 PT); Le Chat mostró «You've used your messages for now», desbloqueo anunciado a las 12:56 PM. Archivo: niveles-mistral-2026-12-01.md
+- KIMI — sin voto por congestión: un intento (01:50 PT); kimi.ai devolvió «Too many people are chatting with Kimi» y redirigió a portada sin respuesta. Archivo: niveles-kimi-2026-12-01.md
+- GROK — sin voto por bloqueo: un intento (01:51 PT); grok.com cargó solo «Your request was blocked» (bot wall), sin chat ni inicio de sesión; su límite no pudo comprobarse. Archivo: niveles-grok-2026-12-01.md
+- GLM por API — sin voto previo por timeout (registrado en el cuerpo de la ronda); cubierto por GLM web en esta pata.
+- COPILOT — no intentado: canal inoperante, orden de no forzarlo.
+
+## Confianzas declaradas
+
+Cohere 95 · Qwen 95 · NotebookLM 95 · ChatGPT 88 · MiniMax 87 · GLM web 86 · Gemini 85 · DeepSeek 78 · Perplexity 72 · Claude 70
+
+Cierre de la pata de navegador: 2026-12-01, despachos entre 01:16 y 01:52 PT, ritmo anti-límite respetado (un intento en Mistral/Kimi/Grok, sin reintentos en caliente).
