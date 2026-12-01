@@ -20,6 +20,12 @@ Cuando Sergio dice «compártelo al board», «úsalo con el board» o cualquier
 6. **El cierre declara la cobertura.** Skill cambiada, qué cambió, destinatarios actualizados (n/n, por nombre) y pendientes con su causa. Si un destinatario no puede actualizarse en el acto (sin sesión, sin acceso), queda como pendiente declarado con su ruta de cierre — nunca silencio.
 7. **Registro en el gestor.** Si la skill cambiada toca al panel o a un conector, el cambio se asienta en el mismo acto en la matriz de `gestor_ias_conectores` (alta, baja, relevo, cuota o superficie nueva) y el cierre declara el estado del panel.
 
+## Actualizaciones: primero el repositorio, después el comando de lectura (orden de Sergio, 2026-12-01)
+
+- Toda actualización de skill se publica PRIMERO en el repositorio «cuaderno-de-cocina» y se verifica ahí: la versión vigente es la del repo, y ningún aviso a las IAs sale antes.
+- A cada IA que puede leer el repo se le manda SOLO el comando de lectura — la URL de la skill cambiada —: nunca el texto ni paquetes de skills por una actualización. El paquete por partes queda solo para el alta inicial de un asiento y para la excepción siguiente.
+- Excepción: la IA que no puede leer el repo (Perplexity, verificado: su lector no abre URLs) recibe el texto pegado de la skill cambiada; es su modo de persistencia (paso 5), no un paquete general.
+
 ## Relevo bloqueado por tamaño o por marca de seguridad: se parte (orden de Sergio, 2026-11-30)
 
 Si el relevo del texto completo en un solo envío es bloqueado — marca de verificación de seguridad, límite de tamaño o de adjuntos — la distribución NO se cierra: cambia automáticamente a partes, una skill o sección por envío, en el tamaño que ya pasó (precedente probado la noche del 2026-11-29: la compuerta v3, `entrega_unica_sin_duplicados`, los dos prompts y las cinco enmiendas entraron por piezas a todos los canales mientras el paquete entero era marcado). Cerrar todos los canales PENDIENTE CON CAUSA sin intentar las partes está prohibido: la marca sobre el todo no es evidencia sobre las partes. Si también las partes son bloqueadas, el problema se presenta al board para que proponga la ruta (rige `resolucion_auditada_de_bloqueos`) antes de cerrar ningún canal.
