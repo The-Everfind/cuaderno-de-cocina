@@ -33,3 +33,7 @@ Convención de línea: la línea válida es la del TEXTO CRUDO del archivo (la v
 Solo material de trabajo de este cuaderno. Nunca credenciales, claves, datos personales ni datos de clientes: este repositorio es público.
 
 Política de espacio: solo TEXTO. Nada de binarios ni adjuntos pesados; los anexos pesados viven fuera del repo y aquí se enlazan. Las rondas cerradas se archivan y el índice mantiene solo el mapa activo.
+
+## Regla de supersesión
+
+La versión vigente de cada skill es la de este repositorio. Cualquier copia recibida antes por otro canal (distribuciones por partes, mensajes, cuadernos) queda SUPERADA: si una copia vieja contradice al repo, manda el repo, y todo trabajo nuevo se lee desde aquí.
