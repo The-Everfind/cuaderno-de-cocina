@@ -26,7 +26,16 @@ Cuando Sergio dice «compártelo al board», «úsalo con el board» o cualquier
 - Toda actualización se publica PRIMERO en el repositorio «cuaderno-de-cocina» — la skill completa nueva — y se verifica ahí: la versión vigente es la del repo, y ningún aviso a las IAs sale antes.
 - A cada IA que puede leer el repo se le manda SOLO el comando: «cambié esta skill, actualízala», con la URL de esa skill. Sin texto. El paquete por partes queda solo para el alta inicial de un asiento: la primera corrida de una IA nueva recibe TODAS las skills completas; desde ahí, solo las actualizaciones, cada una por skill completa.
 - A la IA que no puede leer el repo (Perplexity, verificado: su lector no abre URLs) se le manda LA SKILL COMPLETA NUEVA — solo la que cambió — cada vez que cambie. Es su modo de persistencia (paso 5).
-- Al entregar texto (alta inicial o la skill completa a quien no lee el repo): en el momento de enviar, averiguar el tope de escritura por mensaje de ESE destino y armar la MENOR cantidad de bloques que ese tope permita. No se averigua antes ni por separado: es parte del acto de enviar.
+- Al entregar texto (alta inicial o la skill completa a quien no lee el repo): usar el tope utilizable registrado abajo para ESE destino y armar la MENOR cantidad de bloques que ese tope permita, cada bloque con la mayor cantidad de data posible. Destino sin cifra registrada: el tope se determina en el mismo envío (la parte que pasó es la referencia) y el número obtenido se graba en esta tabla en la misma corrida.
+
+**Topes utilizables por mensaje (grabados por orden de Sergio, 2026-12-01; fuentes: evidencia de la casa 2026-11-29/30 y umbrales publicados — los proveedores NO publican la mayoría de sus topes):**
+- **ChatGPT (free): 10.000 caracteres como texto** — publicado: sobre ese umbral el pegado se convierte en adjunto y gasta el cupo de subidas del plan (3/día); bloques de ≤10.000.
+- **Kimi: 4.000 B como texto en línea** — evidencia de la casa: todo pegado mayor se convierte en adjunto (se retira el chip y va como texto); como adjunto, el tamaño deja de ser el límite.
+- **Mistral (Le Chat): el límite no es de tamaño, es de MENSAJES** — ~7 envíos por sesión observados en la casa (prensa secundaria: ~25/día en free); estrategia: pocos mensajes, cada uno lo más grande posible; consolidar pasos en un solo envío.
+- **Claude (free): límite de uso tras pocas tandas** (observado 2026-11-30, fuera ~5 h): pocas tandas, no tandas chicas.
+- **Perplexity: sin tope de volumen alcanzado** — 20 partes + consultas en un hilo (casa); bloques grandes; su límite es de persistencia, no de tamaño.
+- **DeepSeek · Qwen · Gemini web: sin tope alcanzado** con partes de hasta ~35 KB (casa); DeepSeek entrega los textos largos como adjunto .txt y los lee.
+- **Referencia de fraccionamiento probada:** la parte mayor que pasó a todo el panel midió 35.419 B (parte10-gestor); el paquete del 2026-11-30 se fraccionó en partes de ~3–35 KB.
 
 ## Relevo bloqueado por tamaño o por marca de seguridad: se parte (orden de Sergio, 2026-11-30)
 
