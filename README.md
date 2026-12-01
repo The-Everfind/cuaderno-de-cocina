@@ -18,14 +18,18 @@ El mapa completo, archivo por archivo, está en `indice.md`.
 
 Toda lectura se verifica citando el archivo y la línea exactos de lo leído (p. ej. «expedientes/prueba-lectura-2026-11-30.md, línea 13»). Sin cita de archivo y línea, la lectura no se da por verificada.
 
+Convención de línea: la línea válida es la del TEXTO CRUDO del archivo (la vista cruda / la que devuelve el conector), contando desde la primera línea del archivo como línea 1. Las vistas renderizadas (HTML) pueden numerar distinto; ante una discrepancia manda el texto crudo.
+
 ## Protocolo de deliberación
 
 1. Cada deliberación tiene UN expediente canónico en `expedientes/`, con nombre propio por ronda.
 2. Al abrir la ronda, a cada miembro se le da SOLO la URL exacta de ese expediente — el enlace, nunca el contenido pegado.
 3. Cada miembro lee el expediente en el repo, sigue las rutas que el propio expediente nombre para sus anexos, y responde citando archivo y línea de todo lo que use.
-4. Las respuestas se guardan en `respuestas/` y cada lectura queda anotada en `registro/lecturas-verificadas.md`.
+4. Las respuestas se guardan en `respuestas/` y cada lectura queda anotada en `registro/lecturas-verificadas.md`. QUIÉN ESCRIBE: los miembros solo LEEN este repositorio; ninguna IA escribe en él. Quien guarda las respuestas y anota el registro es Jarvis, por el conector — guardar no es tarea de quien responde.
 5. Nadie busca a ciegas: puerta (este README) → mapa completo (`indice.md`) → expediente nombrado de la ronda.
 
 ## Regla de contenido
 
 Solo material de trabajo de este cuaderno. Nunca credenciales, claves, datos personales ni datos de clientes: este repositorio es público.
+
+Política de espacio: solo TEXTO. Nada de binarios ni adjuntos pesados; los anexos pesados viven fuera del repo y aquí se enlazan. Las rondas cerradas se archivan y el índice mantiene solo el mapa activo.
