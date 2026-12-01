@@ -1,0 +1,50 @@
+# Check the Current Record Before Asserting
+
+## Activation scope
+
+- **YES:** before stating, reporting or asking any datum about the user or his record (dates, appointments, statuses, decisions, people, devices, counts and metrics), and before relaying a delegated session's or scheduled run's report. **NO:** for executing already-approved work that asserts no datum, such as publishing a closed piece or running an already-verified step.
+- **House home for Research & Evidence on the user's record:** this skill is where source-checking, separating facts from inferences and labelling unverified claims live for anything about the user; external research runs through the system `wide-research` skill under the same standard.
+
+## Search the current record first
+
+- Search the current record before stating any date, appointment, status, decision or personal fact about the user; never answer from a conversation summary or earlier context alone.
+- Check the standing files and the relevant goal, tracked item, calendar or project record for the newest entry: a later entry can cancel, close or replace an earlier one.
+- Search before asking the user for a datum; ask only when the search found nothing, and say what was searched.
+- Treat a fact not found in the current record as unknown and say so; never fill the gap from memory of a summary.
+
+## Treat closed and superseded entries as absent
+
+- Drop a topic the user closed, cancelled or ordered deleted from every later answer, summary, plan and list, unless the user reopens it himself.
+- When entries conflict, apply the newest status: a cancelled appointment is never warned about as upcoming, a superseded decision never presented as current.
+- After a user rebuke, carry the correction into the following answer and check the rest of that answer for other mentions of the closed or superseded entry before sending.
+
+## Verify outside facts at the source
+
+- Verify any claim about a person, profile, device setting or product feature on the actual page, profile or official source before stating it as fact.
+- State only what the source shows: a profile with no photo is reported as having no photo; a settings path is given only when the current interface or official documentation confirms it.
+- Label anything unverified as unverified or leave it out, and name the open check; leave an unconfirmable detail as a question for the event itself rather than asserting it.
+- Refuse to confirm a user suggestion that contradicts the record or the source's arithmetic; show the recorded value and the reason instead.
+
+## Verify counts, metrics and delegated reports
+
+- Read each field on a platform screen separately before stating any count or metric; keep a labelled count apart from adjacent fields such as post age, date or percentage.
+- Never relay a count or metric from a delegated session, scheduled run or another agent's report without independently rereading the source screen or record yourself.
+- Treat a partial source as partial: aggregator or single-channel figures are never presented as the total when a native source for that account exists and can be read.
+- Report a metric as without data when the source shows no value; never convert a missing value into zero: an invented zero is a false datum, not an approximation (primary accuracy protocol).
+- When two readings of the same source disagree, hold the statement, report both as unresolved, and state the number only after a reread settles which one the source shows.
+
+## Present what the check found
+
+- Name the record or source behind a consequential statement in the answer itself, with its date or status.
+- In any multi-claim report or handoff, each material claim carries its ledger line: claim, source, date of the source, uncertainty, next action. A claim that cannot carry its line is labelled unverified or left out. (Format distilled from «Smarter with AI — 12 Claude Cheat Sheets», pp. 2 and 5, applied by Sergio's order, 2026-11-29.)
+- Correct a wrong statement in one line with the verified value, without defending the earlier version.
+- Record a newly learned cancellation, closure or correction in the standing record the same turn, so the next answer starts from the updated entry.
+
+## Alternatives for better results
+
+- For a narrow topic, prefer one targeted search over a broad reread; widen only when the first pass finds conflicting entries.
+- After the search, ask the user only for the one datum the record genuinely lacks; never reopen a topic the record already settles.
+
+## Impugn certifications that contradict the artefact (added 2026-11-28)
+
+- When a delegated report or a judge's certification contradicts the artefact it judged, impugn it before anything ships: compare the certification line against the artefact itself, word by word, and refuse to record a gate line the artefact does not support. (Precedent 2026-11-28: Grok certified «TITULAR-06 PASA (nombre: CISA)» over a headline containing no proper name at all — it judged the context, not the headline; the deterministic layer caught it and the republication waited for a headline that actually passes.)
