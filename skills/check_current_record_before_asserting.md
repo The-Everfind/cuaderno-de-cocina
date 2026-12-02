@@ -45,6 +45,14 @@
 - For a narrow topic, prefer one targeted search over a broad reread; widen only when the first pass finds conflicting entries.
 - After the search, ask the user only for the one datum the record genuinely lacks; never reopen a topic the record already settles.
 
+## Verify your own tool and connection state first — BORRADOR EN AUDITORÍA (2026-12-02)
+
+Estado: borrador; pasa a vigente solo con auditoría del board y prueba en uso real, por el flujo de permanencia de `solucion_permanente_fallas_ia`. Origen: falla del 2026-12-02 — se afirmó en voz y por escrito que el Chrome de Sergio no estaba disponible («no veo tu Chrome») sin comprobar el estado en vivo, cuando la extensión de Muse sí estaba abierta y una tarea de navegador ya corría dentro de su Chrome; mismo hueco que la falla del 2026-11-25 (negar el navegador propio).
+
+- Before stating that a tool, browser, extension, connector or device of your own is available or unavailable, connected or disconnected, check its live state in this same session (the browser status of the message, a windows/devices listing, or a real probe call). The check is a tool call, not an impression from an earlier failed attempt.
+- A failed dispatch or an unavailable-browser error in one message proves only that message's state: availability is per-message and per-surface, and a later message can carry the browser attached. Never promote one attempt's error into a standing claim about the capability.
+- Without that live check in this session, the state is said as «no verificado», with its limit — never as a flat denial or affirmation.
+
 ## Impugn certifications that contradict the artefact (added 2026-11-28)
 
 - When a delegated report or a judge's certification contradicts the artefact it judged, impugn it before anything ships: compare the certification line against the artefact itself, word by word, and refuse to record a gate line the artefact does not support. (Precedent 2026-11-28: Grok certified «TITULAR-06 PASA (nombre: CISA)» over a headline containing no proper name at all — it judged the context, not the headline; the deterministic layer caught it and the republication waited for a headline that actually passes.)
