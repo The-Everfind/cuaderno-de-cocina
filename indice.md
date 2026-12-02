@@ -7,12 +7,13 @@ Actualizado en cada subida. Estado real de cada archivo. Subida total CERRADA el
 - `README.md` — puerta: mapa corto, regla de citación (con la convención de línea), protocolo de deliberación, regla de contenido con política de espacio y regla de supersesión (la versión vigente es la de este repo).
 - `indice.md` — este mapa.
 
-## skills/ — el paquete vigente de instrucciones de la casa (45)
+## skills/ — el paquete vigente de instrucciones de la casa (47)
 
 - `skills/amazon_jobs_candidate_portal.md` — subida ✓.
 - `skills/aplicar_lista_siempre.md` — subida ✓.
 - `skills/arbitro_universal.md` — subida ✓.
 - `skills/articulo_excelente.md` — subida ✓.
+- `skills/board_cinco_principales.md` — subida ✓ (nueva, 2026-12-01: estructura del board — cinco principales con N1, N2 y cobertura cruzada).
 - `skills/auditoria_cruzada_entre_ias.md` — subida ✓.
 - `skills/check_current_record_before_asserting.md` — subida ✓.
 - `skills/cola_de_publicacion_verificada.md` — subida ✓.
@@ -23,6 +24,7 @@ Actualizado en cada subida. Estado real de cada archivo. Subida total CERRADA el
 - `skills/data_presentation.md` — subida ✓.
 - `skills/dedicated_chat_topic_handoff.md` — subida ✓.
 - `skills/deliverable_spec_gate.md` — subida ✓.
+- `skills/distribucion_optima_al_board.md` — subida ✓ (nueva, 2026-12-01: canal y fraccionamiento óptimos por destino, con su programa).
 - `skills/documento_deslizable.md` — subida ✓.
 - `skills/ejecucion_controlada.md` — subida ✓.
 - `skills/english_coaching.md` — subida ✓.
@@ -83,3 +85,6 @@ Actualizado en cada subida. Estado real de cada archivo. Subida total CERRADA el
 
 - `registro/lecturas-verificadas.md` — bitácora de lecturas: quién leyó, qué archivo, qué línea, cuándo.
 - `registro/saneado-2026-11-30.md` — qué se quitó de las copias públicas del gestor y de windows_safe_optimization, y por qué.
+- `registro/baja-copilot-2026-12-01.md` — baja de Copilot de todos los sistemas (orden de Sergio, 2026-12-01): motivo, efecto en el repo y condición única de reapertura.
+- `registro/baja-glm-2026-12-01.md` — baja de GLM de todos los sistemas (orden de Sergio, 2026-12-01): su alta nunca llegó a operar (API 429/1305 reiterado, distribución 4/20); efecto en el repo y condición única de reapertura.
+- `registro/baja-qwen-2026-12-01.md` — baja de Qwen de todos los sistemas (orden de Sergio, 2026-12-01): su sesión depende de un gesto suyo en persona cada vez que cae (rompecabezas del ingreso); recalibración por puntaje (armado v4) y condición única de reapertura.
