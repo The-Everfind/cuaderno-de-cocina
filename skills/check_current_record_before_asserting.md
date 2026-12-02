@@ -47,10 +47,13 @@
 
 ## Verify your own tool and connection state first — BORRADOR EN AUDITORÍA (2026-12-02)
 
-Estado: borrador; pasa a vigente solo con auditoría del board y prueba en uso real, por el flujo de permanencia de `solucion_permanente_fallas_ia`. Origen: falla del 2026-12-02 — se afirmó en voz y por escrito que el Chrome de Sergio no estaba disponible («no veo tu Chrome») sin comprobar el estado en vivo, cuando la extensión de Muse sí estaba abierta y una tarea de navegador ya corría dentro de su Chrome; mismo hueco que la falla del 2026-11-25 (negar el navegador propio).
+Estado: borrador auditado — mini board del 2026-12-02: PASA CON AJUSTES 3/3 (Gemini, ChatGPT y Muse), con los ajustes aplicados el mismo día (acta: `~/workspace/board-arquitectura/files/acta-mini-board-auditoria-check-record-2026-12-02.md`); pasa a vigente solo con la prueba en uso real, por el flujo de permanencia de `solucion_permanente_fallas_ia`. Origen: falla del 2026-12-02 — se afirmó en voz y por escrito que el Chrome de Sergio no estaba disponible («no veo tu Chrome») sin comprobar el estado en vivo, cuando la extensión de Muse sí estaba abierta y una tarea de navegador ya corría dentro de su Chrome; mismo hueco que la falla del 2026-11-25 (negar el navegador propio).
 
 - Before stating that a tool, browser, extension, connector or device of your own is available or unavailable, connected or disconnected, check its live state in this same session (the browser status of the message, a windows/devices listing, or a real probe call). The check is a tool call, not an impression from an earlier failed attempt.
+- Check the actual live state of the specific tool, browser or extension being discussed. A successful probe confirms only the capability and scope it actually tested; an untested capability remains unverified.
 - A failed dispatch or an unavailable-browser error in one message proves only that message's state: availability is per-message and per-surface, and a later message can carry the browser attached. Never promote one attempt's error into a standing claim about the capability.
+- If the extension is inactive or the browser is not attached to the current message, ask Sergio to activate it and retry in a new message.
+- If the live check shows the tool available, use it in the same turn: a verified availability is not reported as a problem, and the work does not wait for a new message.
 - Without that live check in this session, the state is said as «no verificado», with its limit — never as a flat denial or affirmation.
 
 ## Impugn certifications that contradict the artefact (added 2026-11-28)
