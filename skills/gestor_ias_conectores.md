@@ -67,6 +67,18 @@ La cadena de funciones de publicación (caza · foto · árbitro, con sus tres p
 
 - **Condición general por plan** (orden de Sergio, 2026-11-29): **toda IA en plan gratuito es SOLO PARA TEXTO** — la condición aplica por plan, no por nombre; si una IA pasa a plan pagado, su condición se revisa. Excepción: Gemini por web, con fotos y PDFs; por API sigue en texto.
 
+## Arquitectura de enrutamiento híbrido — el mapa que ordena este procedimiento (v2 destilada, aplicada 2026-12-04)
+
+El procedimiento de arriba es el ÚNICO de la casa; esta arquitectura lo enmarca sin crear un segundo procedimiento (documento rector: `~/workspace/board-arquitectura/files/arquitectura-enrutamiento-hibrido-v2-destilada.md`; skill operativa: `enrutamiento_hibrido`; flujo: `~/workspace/board-arquitectura/files/flujo-enrutamiento-hibrido-v1.md`; protocolo: `~/workspace/board-arquitectura/files/protocolo-puerta-unica-v1.md`; script: `~/workspace/board-arquitectura/programas/enrutador.py`):
+
+- **La puerta son reglas + validadores, no un agente en serie:** los crons nacen autónomos (plantilla + `arbitro.py` + `vigia.py`); Jarvis clasifica solo los encargos que él despacha.
+- **Exención trivial:** petición de un paso y cierre inmediato → ejecución directa, sin puerta (mismo criterio que Enjambre y árbitro de proceso).
+- **Filtro mecánico temprano:** si un script puede hacer la tarea, la capa de scripts la absorbe ANTES de asignar asiento; ningún token de IA paga trabajo mecánico.
+- **Un solo presupuesto por corrida**, declarado en el paso 4 del procedimiento y **reservado contra la cuota del asiento** al declarar la ruta (la cuota es compartida: dos corridas no presupuestan contra el mismo cupo); si la tarea se parte, esa declaración ES el presupuesto del manifiesto del Enjambre.
+- **Reconciliación de costo al cierre:** el registro del paso 5 incluye los tokens reales cuando el proveedor los da; la corrida cierra comparando gasto real vs presupuesto — lo no medible se declara «sin medir», no se estima.
+- **Fallo total:** si todos los elegibles de una función caen, el relevo entre niveles respeta el nivel mínimo de la clasificación y la independencia de familia del árbitro; sin relevo válido, la petición queda diferida con estado declarado y hora de reintento atada a la liberación más próxima conocida, y lo urgente se reporta a Sergio como estado en el mismo acto.
+- **Los datos vivos (puntajes, cuotas, salud) viven SOLO en esta matriz:** ningún documento de arquitectura los republica; la unidad de ruteo es la función asignada, y el puntaje desempata entre elegibles — nunca rutea solo.
+
 ## Salud y relevo
 
 - Ruta dormida que se usa hoy se re-verifica hoy con una llamada real; el resultado y la fecha entran a la matriz en el mismo acto.
