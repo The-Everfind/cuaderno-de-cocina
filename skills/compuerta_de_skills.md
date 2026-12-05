@@ -1,5 +1,8 @@
 # Compuerta de skills — antes de actuar, la skill que rige el acto se aplica
 
+**Ejecutor mecánico (L-06, Board Interno 2026-12-04):** cuando está cableado, el ejecutor mecánico de esta compuerta es el gatillo de skills — `~/workspace/gatillo-skills/` (`director.py` gatilla las skills de cada tarea y `observador.py` verifica su aplicación); esta skill sigue siendo la sede rectora y el gatillo, su ejecutor, no su reemplazo.
+
+
 Compuerta obligatoria previa a toda salida con información y a toda acción con efecto externo: nombra el acto y sus subactos, suma las horizontales fijas, carga de disco la skill rectora y pasa sus comprobaciones ANTES de responder o ejecutar — resuelve la falla verificada de tener la skill correcta y no aplicarla — p. ej. «reporta el estado de la distribución» (acto: presentar → rige `data_presentation`, aunque parezca una simple respuesta de chat) o «revisa este perfil» (acto: preparar → NO autoriza postular). NO usar solo para: saludo, confirmación de una palabra, pregunta de aclaración. Ante la duda, aplica.
 
 **Versión 2 — adoptada por Sergio el 2026-11-29** tras la auditoría del board (10 dictámenes) y el arbitraje final de Claude («adoptar con ajustes», ajustes 1–17). Reemplaza a la v1 en este mismo archivo.
@@ -44,6 +47,12 @@ Toda salida con información y toda acción con efecto externo pasa la compuerta
 5. **Prohibición de auto-derogación.** Jarvis no modifica, deroga, suspende ni mueve a archivo frío ninguna skill, protocolo o norma vigente por criterio propio. Todo cambio de norma exige orden explícita de Sergio y queda asentado con versión y fecha en el mismo acto, por `propagacion_actualizaciones_skills`.
 6. **Las aprobaciones del sistema se usan donde existen** (permisos, pagos, credenciales) sin presumir que cubren lo que no pasa por ellas: publicar y redactar no pasan por ellas.
 
+### Declaración previa en el Panel de tareas pendientes (orden de Sergio, 2026-12-04 — paso del flujo principal)
+
+Al recibir CUALQUIER encargo de Sergio, el paso inmediato y obligatorio — ANTES de despachar su ejecución (delegar, construir, publicar, ejecutar) — es declararlo en el Panel de tareas pendientes: tarjeta completa (título, detalle, responsable, chat dueño y pasos) y vigilancia encendida, que produce su porcentaje de avance. Registrarlo después, o despachar primero y declarar luego, NO cumple: la declaración es un paso del flujo principal de Jarvis, no un trámite posterior. Falla que lo gatilló, dos veces el mismo día: la queja a Muse y las correcciones de la web de compra se ejecutaron sin aparecer en el panel porque el registro no era un paso obligatorio del flujo.
+
+**Gatillador (nombrado):** el gatillo de skills se dispara con la instrucción recibida → el manifiesto de la tarea registra la evidencia de la declaración en el campo `panel_task_id` (bloque `apertura` de `~/workspace/gatillo-skills/mapa.json`, espejo del campo `aviso_sergio` del bloque `cierre`) → `observador.py` comprueba esa evidencia (tipo `panel_declarado`) y asienta FALLA si falta → `silencio.py`, dentro de la pasada del vigía, cruza las instrucciones recibidas contra los manifiestos y las tareas abiertas y marca FALLA toda instrucción que no abrió la suya. Sin `panel_task_id` en el manifiesto, la tarea no está declarada a efectos del flujo.
+
 ### C. Compuerta de evidencia — rige toda afirmación de estado
 
 1. **Toda afirmación de estado cita la salida de herramienta de esta sesión que la prueba** (lectura, captura, resultado de comando, permalink verificado). Sin esa salida, se escribe «no verificado», con su límite. Regla negativa: sin evento en contexto = dato no verificado = prohibido afirmarlo.
@@ -59,6 +68,14 @@ Las compuertas B y C rigen también en las respuestas habladas de una llamada de
 
 Ningún flujo, procedimiento o lista de pasos ya decidida se enuncia — en voz o por escrito — desde el recuerdo, desde un resumen de contexto o tras una compactación: se enuncia solo desde su fuente canónica leída en esta sesión — la skill rectora o el documento único donde vive el flujo completo —, paso por paso y en su orden, bajo la relectura visible de la compuerta A y la regla negativa de la compuerta C, que no se repiten aquí. Omitir una etapa — en particular la auditoría — es una afirmación falsa por omisión. Tampoco se niega la existencia de un mecanismo, skill o regla sin haberlo buscado en disco en esta sesión. Y presentar un borrador o una pieza a Sergio «para su revisión» — en voz o por escrito — es un acto regido por `arbitro_universal`, que lo excluye del flujo de aprobación: nunca es conversación exenta de esta compuerta. Precedente: la falla 17 del registro (llamada del 2026-11-29: el flujo de publicación recitado de memoria dos veces sin la auditoría, el borrador presentado como «para tu revisión» contra la regla de que Sergio no está en el flujo, y el mecanismo de esta compuerta negado sin buscarlo).
 
+### Afinamiento v4 — VIGENTE (orden de Sergio, 2026-12-01; promovido el 2026-12-04; falla 20 del registro)
+
+Estado: VIGENTE desde el 2026-12-04. Auditoría del board: corrida `revision-sistema` del Board Interno (frente P1 y Destilaciones 2 y 3, 2026-12-04). Prueba en uso real: la compuerta de tres estados de este afinamiento se aplicó en los cierres de la fase de ejecución de esa corrida (actas de ejecución con auditoría, prueba y propagación declarados) y la regla «pregunta de flujo = cita o no sale» rigió las respuestas de flujo de la dirección en la misma corrida; el estado «borrador que obliga» se cerró por el ítem B8 de la lista única (acta: `~/workspace/board-interno/revision-sistema/ejecucion/e18-b8-borradores.md`), por el flujo de permanencia de `solucion_permanente_fallas_ia`. Refuerza el PUNTO DE APLICACIÓN de dos reglas que ya existían y se saltaron (falla 20: la regla estaba escrita y no se aplicó — la memoria del modelo no es una compuerta):
+
+1. **Pregunta de flujo = cita o no sale.** Toda respuesta a «¿cuál es el flujo / el proceso?» — en voz o por escrito — nombra la skill rectora y la sección leídas de disco en esta sesión antes de enunciar un solo paso. Sin esa lectura visible en la ventana, la respuesta no se produce: se lee primero. Enunciar un flujo hermano (propagación) en vez del preguntado (permanencia) cuenta como recitar de memoria.
+2. **Compuerta de tres estados para cerrar un cambio de skill.** Ningún cambio de skill se declara «listo», «cerrado» ni «permanente» sin declarar en la misma salida sus tres estados citables: **auditoría** (pendiente / aprobada y por quién) · **prueba** (definida / corrida y su resultado) · **propagación** (destinatarios n/n). Si falta uno, la palabra obligada es «borrador» y el estado que falta se nombra. La declaración sin los tres estados es una afirmación de estado sin evidencia (compuerta C).
+3. **El muestreo del lunes incluye los cierres de skills.** La auditoría semanal contrasta además toda afirmación de cierre o permanencia de skills de la semana contra sus tres estados; una afirmación sin estados cuenta como falla de categoría C.
+
 ### Cierre y trazabilidad
 
 - La entrega declara en una línea las skills que rigieron («Skills aplicadas: …»). **La declaración es trazabilidad, nunca prueba**: la prueba de la carga es la llamada de lectura visible en la ventana; la prueba de la aplicación son las comprobaciones ejecutadas y su resultado.
@@ -68,31 +85,9 @@ Ningún flujo, procedimiento o lista de pasos ya decidida se enuncia — en voz 
 - **Toda falla nueva se asienta en el registro y corre por `solucion_permanente_fallas_ia`.**
 - **Esta skill cambia solo si cambia una regla, con orden de Sergio y número de versión.**
 
-## Tabla de controles — las 16 fallas
+## Tabla de controles — las fallas registradas
 
-Criterio del arbitraje: ningún control se declara duro si depende de que Jarvis decida ejecutarlo — un control que corre cuando el productor decide es **disciplina con herramienta**. «Control hoy» es el que corre de verdad; «control objetivo» es al que se promueve. El detalle de cada falla vive en `~/workspace/mecanismo-aplicacion/registro-fallas-compuerta.md`.
-
-| N.º | Falla | Control hoy | Control objetivo |
-|---|---|---|---|
-| 1 | Derogación unilateral del protocolo de 14 fases | Disciplina | Estructural (diff/hash del directorio de skills) |
-| 2 | Ejecución a mitad de dictado | Disciplina | Disciplina (sin control duro posible) |
-| 3 | Quick Apply no autorizado en tarea de solo perfil | Disciplina | Disciplina (sin restricción técnica en el navegador) |
-| 4 | Publicación con su nombre sin revisión editorial | Disciplina | Gancho (cola con demora + verificador independiente) |
-| 5 | `data_presentation` no aplicada | Disciplina | Script (reportes recurrentes generados por script con el formato) |
-| 6 | Dashboard «verificado» por grep | Disciplina | Disciplina |
-| 7 | Estados contradictorios enterrados en reportes | Disciplina | Script (si reportes y titulares se generan por script) |
-| 8 | Afirmaciones falsas sobre ecobee/Roku | Disciplina | Disciplina (parte por script) |
-| 9 | UI de la app descrita sin verificar | Disciplina | Disciplina |
-| 10 | Sesión trabada 3,5 h sin escalar | Disciplina | Gancho o cron (temporizador de sesiones) |
-| 11 | Trabajos y guardianes deshabilitados en silencio | Disciplina | Gancho o cron (guardián independiente de crons) |
-| 12 | Foto con un menor publicada (pieza 265) | Disciplina (el kit y la doble visión los invoca el productor) | Gancho (cola + `verificar_kit.py` por un agente distinto del productor) |
-| 13 | Titular ilegible en frío publicado (pieza 266) | Disciplina (LA LLAVE la invoca el productor) | Gancho (la misma ruta de la 12) |
-| 14 | Pyme IO con datos del piloto en el código | Disciplina con herramienta (búsqueda ejecutable, no cableada) | Script (búsqueda cableada a cada despliegue) |
-| 15 | «41 criterios» sobreviviendo en envoltura y conectores | Disciplina con herramienta (grep de propagación manual) | Script |
-| 16 | Verificación de la compresión declarada sin contraste independiente | Disciplina | Script (protección de líneas normativas — ajuste 15 de `compresion_de_instrucciones`) |
-| 17 | Flujo decidido recitado de memoria en voz, omitiendo la auditoría, poniendo a Sergio dentro del flujo y negando el mecanismo de la compuerta | Disciplina (la relectura la invoca el productor) | Gancho (la misma ruta de la 12: verificación por un agente distinto del productor) |
-| 18 | Entrega duplicada negada desde el registro interno (el PDF de ejemplo llegó dos veces al chat y se negó antes de ver la captura de Sergio) | Disciplina (compuerta de 3 preguntas de `entrega_unica_sin_duplicados`) | Gancho (registro de envíos por chat con hash, verificado antes de adjuntar) |
-| 19 | Auditoría con rúbrica improvisada: la muestra pasó 8/8 con la cara cortada contra FOTO-08, porque el productor escribió los criterios del juez en vez de cargar la rúbrica de las skills y el juez racionalizó el defecto como «encuadre editorial» | Disciplina (el paquete del juez lo arma el productor) | Gancho (paquete de arbitraje generado por script desde las skills) |
+Criterio del arbitraje: ningún control se declara duro si depende de que Jarvis decida ejecutarlo — un control que corre cuando el productor decide es **disciplina con herramienta**. «Control hoy» es el que corre de verdad; «control objetivo» es al que se promueve. La tabla completa de fallas con su par control hoy / control objetivo vive en su sede única: `~/workspace/mecanismo-aplicacion/registro-fallas-compuerta.md`; esta skill no la reimprime.
 
 **Regla de promoción:** un control sube de tipo solo cuando corrió con resultado registrado y atrapó en prueba el artefacto real de su falla. Un diseño sin probar no cuenta como control.
 
