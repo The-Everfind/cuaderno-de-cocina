@@ -12,6 +12,7 @@ Skill de aplicación obligatoria: existe para que las reglas aprendidas se APLIQ
 - **Núcleo de la casa** (identidad, normas universales, compuertas): `~/workspace/mecanismo-aplicacion/nucleo-casa-v1.md` — se copia ÍNTEGRO en todo encargo delegado.
 - **Módulos por tarea**: `~/workspace/mecanismo-aplicacion/modulos/modulo-{foto,video,linkedin,revista-web,empleo,finanzas,pyme-io}-v1.md` — se cita el de la tarea por su ruta; su texto se pega solo si el ejecutor no puede leer el workspace.
 - **Compuerta de spec**: skill `deliverable_spec_gate`.
+- **Nota (L-17, Board Interno 2026-12-04 — falso positivo asentado, NO corregir):** la ruta de «Módulos por tarea» de esta skill (`modulo-{foto,video,linkedin,revista-web,empleo,finanzas,pyme-io}-v1.md`) es un **patrón glob-ejemplo**, no una ruta literal: la medición por ruta del expediente (delta 2 §4: 64 referencias únicas, 0 rutas muertas) probó que los señalamientos de «rutas muertas / skills inexistentes» (H9) eran falsos positivos. El glob se conserva tal cual.
 
 ## Antes de cualquier encargo no trivial
 
