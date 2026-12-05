@@ -41,6 +41,9 @@ Antes de entregar cualquier pieza: **¿se reconoce como nuestra sin mirar el log
 - Va **pequeña y a un lado — en este formato, a la izquierda** — y **nunca es la protagonista**: la protagonista es la noticia (titular y foto). Sin wordmarks gigantes ni logos al centro.
 - En la web las fotos van limpias, sin sello; el sello es de LinkedIn y de los documentos.
 
+## Plantilla — portada de revista (tarjeta de noticia) (Sergio, 2026-11-30)
+
+El formato de portada para noticias de las revistas vive en su sede única: la skill `plantilla_portada_revista` (la tarjeta fijada por Sergio sobre su ejemplo del 2026-11-30). Esta skill conserva la autoridad estética general de la casa; la plantilla de portada no se reimprime aquí.
 ## Estética fija del documento deslizable — la plantilla v8 (Sergio, 2026-11-29)
 
 **Orden de Sergio: «modifica el skill para que siempre tenga esta estética».** Todo documento deslizable de la casa se produce con ESTA composición, lámina por lámina; no se improvisa otra. **La PRODUCCIÓN de este formato — flujo, reglas duras, auditoría y entrega — la gobierna la skill `documento_deslizable`; esta skill sigue siendo la autoridad estética que aquella aplica.** Referencia construida y aprobada en dirección por Sergio: `~/workspace/your_files/muestra-lamina-documento-claude-v8.png` (script `build-muestra-lamina-claude-v8.py`), auditada contra el perfil de referencia (v7: PASA 8/8 con anti-PPT; v8 = v7 con las correcciones de Sergio).
@@ -63,12 +66,7 @@ Dictadas por Sergio al rechazar la v1 del deslizable de Haas; rigen para todo do
 
 ## Regla general de producción — los skills de documentos, en todo documento
 
-**(Orden de Sergio, 2026-11-29: «ese documento tiene que seguir todos los estándares de la producción que usamos siempre… no solamente para la redacción de LinkedIn o de la revista: en general, para emitir cualquier documento». Precisión del mismo día: «no es todos los skills, sino todos los skills que se usan para documentos — para fotos, para textos».)**
-
-- Todo documento o pieza — de cualquier frente — se produce y se audita con **todos los skills que se usan para documentos y para cada una de sus partes**: foto → los 12 criterios FOTO de `articulo_excelente` + Prompt Maestro de Foto (profesional, bien encuadrada, que narre lo que dice el titular; ninguna cara cortada por el borde) · titular → los 13 criterios TITULAR de `articulo_excelente`, con lectura en frío · texto → los 17 criterios TEXTO de `articulo_excelente` · presentación → `data_presentation` · estética → esta skill · auditoría → `arbitro_universal` con la rúbrica de las skills leída de disco · entrega → `deliverable_spec_gate` y `entrega_unica_sin_duplicados`.
-- Los básicos que Sergio nombró (foto, titular, texto) son el piso, no el techo: dentro de los skills de documentos se aplican todos los que el documento necesite para salir bien.
-- Una foto que entra en cualquier documento pasa el filtro de foto completo; un titular, el de titular; un texto, el de texto. Sin excepción por tipo de documento.
-
+Toda pieza se produce y audita con todos los skills que se usan para documentos y para cada una de sus partes (orden de Sergio, 2026-11-29; precisión suya del mismo día: «no es todos los skills, sino todos los skills que se usan para documentos — para fotos, para textos»). La formulación íntegra y su despliegue por parte (foto · titular · texto · presentación · estética · auditoría · entrega) viven en su sede: `deliverable_spec_gate` §«The document skills apply — to every document».
 ## Perfil visual de referencia — los ejemplos de Sergio (2026-11-29, chat de LinkedIn)
 
 Sergio recorrió LinkedIn y envió 9 piezas reales (TD SYNNEX ×6, Alumni Ventures ×2, EKOS/TD SYNNEX ×1) con esta orden: **«De todas estas tiene que haber un skill, para que salgan así. Bien detallado.»** Su vara declarada: las de TD SYNNEX le llaman la atención **por la gráfica, antes de ver la marca** — «cuando veo esa clase de trabajo me llama mucho a leer». Este perfil es la vara de acabado de toda pieza visual de la casa; la auditoría interna NO sustituye esta vara (precedente: la muestra v6 del deslizable pasó la auditoría de skills y Sergio la rechazó — «Está malísimo» — por verse como PPT básico frente a estos ejemplos).
