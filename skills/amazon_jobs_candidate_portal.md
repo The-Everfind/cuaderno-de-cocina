@@ -18,7 +18,7 @@
 
 ## Pass the verification code the protected way
 
-- When the portal asks for a code, search Gmail for the recent verification message from no-reply@jobs.amazon.com, following the Gmail connector doc (`/opt/hatch/connectors/gmail/CONNECTOR.md`).
+- When the portal asks for a code, search Gmail for the recent verification message from Amazon Jobs' notification sender (the automated no-reply address at the jobs.amazon.com domain), following the Gmail connector doc (`/opt/hatch/connectors/gmail/CONNECTOR.md`).
 - Pass only the protected credential reference the read returns into the browser task with `browser.steer_task` for credential fill.
 - When a read returns the raw code instead of the protected reference, close the browser task without retries and report the login as blocked; never relay or log a raw code.
 - Allow at most one code resend per cycle; close the cycle as blocked when the second code also fails.
