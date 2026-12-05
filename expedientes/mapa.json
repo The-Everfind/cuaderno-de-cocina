@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "descripcion": "Mapa fijo tarea->skills del gatillo. El director activa SOLO los skills de la tarea; el observador verifica su evidencia. Estilo SimpliVity: datos, no codigo compartido.",
+ "horizontales": [
+  {
+   "skill": "data_presentation",
+   "ruta": "~/workspace/custom-skills/data_presentation/SKILL.md"
+  },
+  {
+   "skill": "check_current_record_before_asserting",
+   "ruta": "~/workspace/custom-skills/check_current_record_before_asserting/SKILL.md"
+  },
+  {
+   "skill": "token_efficient_flow",
+   "ruta": "~/workspace/custom-skills/token_efficient_flow/SKILL.md"
+  }
+ ],
+ "tareas": {
+  "publicacion-pieza-linkedin": {
+   "descripcion": "Producir y publicar una pieza de revista (caza/guardian/consumidor): kit, foto, arbitraje, Buffer, web.",
+   "skills": [
+    {
+     "skill": "articulo_excelente",
+     "ruta": "~/workspace/custom-skills/articulo_excelente/SKILL.md"
+    },
+    {
+     "skill": "plantilla_portada_revista",
+     "ruta": "~/workspace/custom-skills/plantilla_portada_revista/SKILL.md"
+    },
+    {
+     "skill": "buffer_ahorro_llamadas",
+     "ruta": "~/workspace/custom-skills/buffer_ahorro_llamadas/SKILL.md"
+    },
+    {
+     "skill": "cola_de_publicacion_verificada",
+     "ruta": "~/workspace/custom-skills/cola_de_publicacion_verificada/SKILL.md"
+    },
+    {
+     "skill": "social_publishing_standing_authorization",
+     "ruta": "~/workspace/custom-skills/social_publishing_standing_authorization/SKILL.md"
+    }
+   ],
+   "evidencias": [
+    {
+     "tipo": "archivo_contiene",
+     "archivo": "paso0.md",
+     "patron": "Wikimedia Commons|primaria|procedencia|Procedencia",
+     "nombre": "paso0 con procedencia de la foto"
+    },
+    {
+     "tipo": "archivo_no_contiene",
+     "archivo": "paso0.md",
+     "patron": "ilustración ROTULADA|ilustracion ROTULADA|tarjeta de texto",
+     "nombre": "foto NO es tarjeta ilustrada (regla Sergio 2026-12-04)"
+    },
+    {
+     "tipo": "archivo_contiene",
+     "archivo": "dictamen.md",
+     "patron": "FOTO DICTAMEN|APTO",
+     "nombre": "dictamen del arbitro en el kit"
+    },
+    {
+     "tipo": "registro_patas",
+     "pata": "pagina",
+     "nombre": "pata de pagina registrada con permalink o desviacion aprobada"
+    },
+    {
+     "tipo": "sin_descripciones_internas",
+     "nombre": "producto sin descripciones internas: sin_descripciones_internas.py exit 0 sobre archivos_producto del manifiesto (regla Sergio 2026-12-04)"
+    },
+    {
+     "tipo": "aviso_sergio",
+     "nombre": "aviso de cierre entregado a Sergio registrado en el manifiesto (regla general 2026-12-04)"
+    },
+    {
+     "tipo": "panel_declarado",
+     "nombre": "declaracion en el Panel de tareas pendientes registrada en el manifiesto (panel_task_id; regla general 2026-12-04)"
+    },
+    {
+     "tipo": "formato_sergio",
+     "nombre": "entrega a Sergio en formato esquematico con la data COMPLETA (data_presentation: idea grande primero, bloques con sentido, una idea por renglon, no prosa; destacar nunca es omitir: total declarado N de N) verificada por el observador sobre el archivo de la entrega registrado en el manifiesto (regla Sergio 2026-12-04)"
+    }
+   ]
+  },
+  "republicacion-pieza": {
+   "descripcion": "Borrar y republicar una pieza por orden de Sergio (foto o texto), con registros corregidos.",
+   "skills": [
+    {
+     "skill": "articulo_excelente",
+     "ruta": "~/workspace/custom-skills/articulo_excelente/SKILL.md"
+    },
+    {
+     "skill": "check_current_record_before_asserting",
+     "ruta": "~/workspace/custom-skills/check_current_record_before_asserting/SKILL.md"
+    }
+   ],
+   "evidencias": [
+    {
+     "tipo": "archivo_contiene",
+     "archivo": "permalinks.txt",
+     "patron": "BORRADO",
+     "nombre": "permalinks originales marcados BORRADOS"
+    },
+    {
+     "tipo": "archivo_contiene",
+     "archivo": "paso0.md",
+     "patron": "REPUBLICACIÓN",
+     "nombre": "paso0 registra la republicacion y su causa"
+    },
+    {
+     "tipo": "sin_descripciones_internas",
+     "nombre": "producto sin descripciones internas: sin_descripciones_internas.py exit 0 sobre archivos_producto del manifiesto (regla Sergio 2026-12-04)"
+    },
+    {
+     "tipo": "aviso_sergio",
+     "nombre": "aviso de cierre entregado a Sergio registrado en el manifiesto (regla general 2026-12-04)"
+    },
+    {
+     "tipo": "panel_declarado",
+     "nombre": "declaracion en el Panel de tareas pendientes registrada en el manifiesto (panel_task_id; regla general 2026-12-04)"
+    },
+    {
+     "tipo": "formato_sergio",
+     "nombre": "entrega a Sergio en formato esquematico con la data COMPLETA (data_presentation: idea grande primero, bloques con sentido, una idea por renglon, no prosa; destacar nunca es omitir: total declarado N de N) verificada por el observador sobre el archivo de la entrega registrado en el manifiesto (regla Sergio 2026-12-04)"
+    }
+   ]
+  },
+  "guardian-publicacion": {
+   "descripcion": "Guardian de publicacion (manana/tarde/noche): cruce de patas y verificacion en lo servido.",
+   "skills": [
+    {
+     "skill": "check_current_record_before_asserting",
+     "ruta": "~/workspace/custom-skills/check_current_record_before_asserting/SKILL.md"
+    },
+    {
+     "skill": "cola_de_publicacion_verificada",
+     "ruta": "~/workspace/custom-skills/cola_de_publicacion_verificada/SKILL.md"
+    }
+   ],
+   "evidencias": [
+    {
+     "tipo": "cruce_ok",
+     "nombre": "guardian_cruce.py exit 0 para el dia"
+    },
+    {
+     "tipo": "aviso_sergio",
+     "nombre": "aviso de cierre entregado a Sergio registrado en el manifiesto (regla general 2026-12-04)"
+    },
+    {
+     "tipo": "panel_declarado",
+     "nombre": "declaracion en el Panel de tareas pendientes registrada en el manifiesto (panel_task_id; regla general 2026-12-04)"
+    },
+    {
+     "tipo": "formato_sergio",
+     "nombre": "entrega a Sergio en formato esquematico con la data COMPLETA (data_presentation: idea grande primero, bloques con sentido, una idea por renglon, no prosa; destacar nunca es omitir: total declarado N de N) verificada por el observador sobre el archivo de la entrega registrado en el manifiesto (regla Sergio 2026-12-04)"
+    }
+   ]
+  },
+  "evaluacion-foto": {
+   "descripcion": "Evaluacion y produccion de la foto de una pieza: Paso 0, bloque FOTO de articulo_excelente, plantilla de portada y anti-repeticion de imagenes.",
+   "skills": [
+    {
+     "skill": "articulo_excelente",
+     "ruta": "~/workspace/custom-skills/articulo_excelente/SKILL.md"
+    },
+    {
+     "skill": "plantilla_portada_revista",
+     "ruta": "~/workspace/custom-skills/plantilla_portada_revista/SKILL.md"
+    }
+   ],
+   "evidencias": [
+    {
+     "tipo": "archivo_contiene",
+     "archivo": "paso0.md",
+     "patron": "Wikimedia Commons|primaria|procedencia|Procedencia",
+     "nombre": "Paso 0 con procedencia de la foto"
+    },
+    {
+     "tipo": "archivo_no_contiene",
+     "archivo": "paso0.md",
+     "patron": "ilustración ROTULADA|ilustracion ROTULADA|tarjeta de texto",
+     "nombre": "foto NO es tarjeta ilustrada (regla Sergio 2026-12-04)"
+    },
+    {
+     "tipo": "foto_no_repetida",
+     "archivo": "foto-linkedin",
+     "nombre": "anti-repeticion: el hash de la foto no aparece en otro kit publicado"
+    },
+    {
+     "tipo": "aviso_sergio",
+     "nombre": "aviso de cierre entregado a Sergio registrado en el manifiesto (regla general 2026-12-04)"
+    },
+    {
+     "tipo": "panel_declarado",
+     "nombre": "declaracion en el Panel de tareas pendientes registrada en el manifiesto (panel_task_id; regla general 2026-12-04)"
+    },
+    {
+     "tipo": "formato_sergio",
+     "nombre": "entrega a Sergio en formato esquematico con la data COMPLETA (data_presentation: idea grande primero, bloques con sentido, una idea por renglon, no prosa; destacar nunca es omitir: total declarado N de N) verificada por el observador sobre el archivo de la entrega registrado en el manifiesto (regla Sergio 2026-12-04)"
+    }
+   ]
+  },
+  "caza-viral": {
+   "descripcion": "Caza de virales (rondas :44 y de zonas): formula literal v3, doble pasada, verificacion en primaria, ranking.",
+   "skills": [
+    {
+     "skill": "provider_quota_contingency_ladder",
+     "ruta": "~/workspace/custom-skills/provider_quota_contingency_ladder/SKILL.md"
+    }
+   ],
+   "evidencias": [
+    {
+     "tipo": "archivo_contiene",
+     "archivo": "REPORTE",
+     "patron": "[Cc]andidata",
+     "nombre": "reporte de la corrida con candidatas ordenadas (§6 v3)"
+    },
+    {
+     "tipo": "json_valido",
+     "archivo": "virales-encontrados.json",
+     "nombre": "registro de virales en JSON valido"
+    },
+    {
+     "tipo": "aviso_sergio",
+     "nombre": "aviso de cierre entregado a Sergio registrado en el manifiesto (regla general 2026-12-04)"
+    },
+    {
+     "tipo": "panel_declarado",
+     "nombre": "declaracion en el Panel de tareas pendientes registrada en el manifiesto (panel_task_id; regla general 2026-12-04)"
+    },
+    {
+     "tipo": "formato_sergio",
+     "nombre": "entrega a Sergio en formato esquematico con la data COMPLETA (data_presentation: idea grande primero, bloques con sentido, una idea por renglon, no prosa; destacar nunca es omitir: total declarado N de N) verificada por el observador sobre el archivo de la entrega registrado en el manifiesto (regla Sergio 2026-12-04)"
+    }
+   ]
+  },
+  "consumidor-cola-panel": {
+   "descripcion": "Consumidor de la cola del panel de prensa: carriles en paralelo, compuertas por etapa, cierre con permalink o error concreto.",
+   "skills": [
+    {
+     "skill": "cola_de_publicacion_verificada",
+     "ruta": "~/workspace/custom-skills/cola_de_publicacion_verificada/SKILL.md"
+    },
+    {
+     "skill": "social_publishing_standing_authorization",
+     "ruta": "~/workspace/custom-skills/social_publishing_standing_authorization/SKILL.md"
+    }
+   ],
+   "evidencias": [
+    {
+     "tipo": "registro_patas",
+     "pata": "pagina",
+     "nombre": "la pieza procesada quedo registrada con permalink o error en el registro"
+    },
+    {
+     "tipo": "sin_descripciones_internas",
+     "nombre": "producto sin descripciones internas: sin_descripciones_internas.py exit 0 sobre archivos_producto del manifiesto (regla Sergio 2026-12-04)"
+    },
+    {
+     "tipo": "aviso_sergio",
+     "nombre": "aviso de cierre entregado a Sergio registrado en el manifiesto (regla general 2026-12-04)"
+    },
+    {
+     "tipo": "panel_declarado",
+     "nombre": "declaracion en el Panel de tareas pendientes registrada en el manifiesto (panel_task_id; regla general 2026-12-04)"
+    },
+    {
+     "tipo": "formato_sergio",
+     "nombre": "entrega a Sergio en formato esquematico con la data COMPLETA (data_presentation: idea grande primero, bloques con sentido, una idea por renglon, no prosa; destacar nunca es omitir: total declarado N de N) verificada por el observador sobre el archivo de la entrega registrado en el manifiesto (regla Sergio 2026-12-04)"
+    }
+   ]
+  },
+  "serie-social": {
+   "descripcion": "Publicacion de una pieza de serie social con autorizacion permanente registrada (Buffer, canal designado).",
+   "skills": [
+    {
+     "skill": "social_publishing_standing_authorization",
+     "ruta": "~/workspace/custom-skills/social_publishing_standing_authorization/SKILL.md"
+    },
+    {
+     "skill": "linkedin_comment_standards",
+     "ruta": "~/workspace/custom-skills/linkedin_comment_standards/SKILL.md"
+    }
+   ],
+   "evidencias": [
+    {
+     "tipo": "archivo_contiene",
+     "archivo": "REPORTE",
+     "patron": "https://",
+     "nombre": "cierre verificado en vivo con enlace de la publicacion"
+    },
+    {
+     "tipo": "sin_descripciones_internas",
+     "nombre": "producto sin descripciones internas: sin_descripciones_internas.py exit 0 sobre archivos_producto del manifiesto (regla Sergio 2026-12-04)"
+    },
+    {
+     "tipo": "aviso_sergio",
+     "nombre": "aviso de cierre entregado a Sergio registrado en el manifiesto (regla general 2026-12-04)"
+    },
+    {
+     "tipo": "panel_declarado",
+     "nombre": "declaracion en el Panel de tareas pendientes registrada en el manifiesto (panel_task_id; regla general 2026-12-04)"
+    },
+    {
+     "tipo": "formato_sergio",
+     "nombre": "entrega a Sergio en formato esquematico con la data COMPLETA (data_presentation: idea grande primero, bloques con sentido, una idea por renglon, no prosa; destacar nunca es omitir: total declarado N de N) verificada por el observador sobre el archivo de la entrega registrado en el manifiesto (regla Sergio 2026-12-04)"
+    }
+   ]
+  }
+ },
+ "protocolos_primarios": {
+  "orden": "PRIMERO — antes que cualquier skill, en toda tarea",
+  "fuente": "~/SOUL.md",
+  "verificar_contiene": [
+   "Sentido de urgencia",
+   "Accuracy",
+   "No afirmar sin ejecutar",
+   "Nunca mentir",
+   "Toda tarea encargada se termina",
+   "Resolución de problemas",
+   "Decir lo que no se puede",
+   "Enjambre",
+   "Árbitro de proceso",
+   "Contexto completo a las IAs"
+  ],
+  "nota": "Los diez protocolos primarios (copia suprema en SOUL.md). El director los carga y verifica ANTES de activar los skills de la tarea; si la fuente falta o esta incompleta, la tarea no arranca."
+ },
+ "compuerta": {
+  "skill": "compuerta_de_skills",
+  "ruta": "~/workspace/custom-skills/compuerta_de_skills/SKILL.md",
+  "rol": "compuerta que APLICA las horizontales fijas; no es una horizontal más (L-12, dictamen Board Interno 2026-12-04)"
+ },
+ "apertura": {
+  "regla": "REGLA GENERAL DE APERTURA (Sergio, 2026-12-04): ningun encargo de Sergio se despacha sin declararlo antes en el Panel de tareas pendientes (tarjeta completa y vigilancia encendida). El manifiesto de la tarea registra la declaracion en el campo panel_task_id (id de la tarea creada en el panel). Sin ese campo, el observador marca FALLA. Es el espejo en la apertura del bloque cierre: como ningun cierre es valido sin aviso_sergio, ninguna ejecucion es valida sin panel_task_id.",
+  "campo_manifiesto": "panel_task_id",
+  "vigia": "observador.py, tipo de evidencia panel_declarado, presente en TODAS las tareas del mapa; silencio.py cruza ademas las instrucciones recibidas contra los manifiestos en la pasada del vigia"
+ },
+ "cierre": {
+  "regla": "REGLA GENERAL DE CIERRE (Sergio, 2026-12-04): ningun cierre de tarea es valido sin el aviso de cierre entregado a Sergio. El manifiesto de cierre registra el aviso en el campo aviso_sergio (referencia verificable: chat y hora de la entrega). Sin ese campo, el observador marca FALLA. Es la aplicacion general de su principio: los skills y los scripts resuelven problemas GENERALES; toda falla identificada se convierte en regla vigilada del flujo, nunca en parche de un caso.",
+  "campo_manifiesto": "aviso_sergio",
+  "vigia": "observador.py, tipo de evidencia aviso_sergio, presente en TODAS las tareas del mapa"
+ },
+ "salidas": {
+  "regla": "REGLA DE SALIDAS (Sergio, 2026-12-04): si el resultado va a una inteligencia artificial o a un script -> lenguaje OPTIMIZADO (compresion_de_instrucciones: comprimido, esquematico, no prosa). Si el resultado se entrega a Sergio para que lo lea -> ESQUEMATICO, no prosa, segun data_presentation (presentacion de resultados para humanos). Producto entregable -> deliverable_spec_gate + evidencia sin_descripciones_internas. ALCANCE AMPLIADO (falla 21, orden de Sergio 2026-12-04): la regla cubre TODA entrega sustantiva a Sergio, incluidas las respuestas de analisis en chat o voz que no nacen de una tarea del mapa: la respuesta se vuelca a un archivo de entrega y se registra en el manifiesto de su instruccion (campo entrega_sergio), manifiesto que silencio.py exige para toda instruccion no trivial; sin manifiesto, la entrega no es conforme.",
+  "a_ia": [
+   {
+    "skill": "compresion_de_instrucciones",
+    "ruta": "~/workspace/custom-skills/compresion_de_instrucciones/SKILL.md",
+    "nota": "todo prompt, paquete o script que sale hacia una IA va optimizado: compresion, forma esquematica, nunca prosa"
+   }
+  ],
+  "a_sergio": [
+   {
+    "skill": "data_presentation",
+    "ruta": "~/workspace/custom-skills/data_presentation/SKILL.md",
+    "nota": "resultado para lectura de Sergio: esquematico, NO prosa, segun la investigacion de presentacion de resultados para humanos (data_presentation)"
+   }
+  ],
+  "producto": [
+   {
+    "skill": "deliverable_spec_gate",
+    "ruta": "~/workspace/custom-skills/deliverable_spec_gate/SKILL.md",
+    "nota": "ningun producto lleva descripciones internas del constructor ni lenguaje no impersonal; lo verifica la evidencia sin_descripciones_internas"
+   }
+  ],
+  "vigia": "observador.py, tipo de evidencia formato_sergio, presente en TODAS las tareas del mapa: el manifiesto registra la entrega a Sergio en el campo entrega_sergio (referencia + archivo + total) y el observador comprueba deterministicamente (a) que el archivo es un bloque esquematico (>=3 lineas con contenido, sin muros de prosa >600 caracteres, lineas largas >160 en no mas de 1/3 del total) y (b) que la data va COMPLETA: el campo total declara N y el texto de la entrega declara «N de N». Sin esa evidencia, FALLA. Y (c) destacados con cifra: los spans en negrita que contienen un digito en el texto de la entrega son <=5 (regla 3 de data_presentation: maximo ~5 datos clave destacados por vista); si son mas, FALLA."
+ }
+}
