@@ -16,8 +16,7 @@ Ningún cambio normativo se cierra sin diff verificable, sin procedencia y sin e
 
 ## Estado del mecanismo
 
-Norma vigente desde el 2026-11-29. **Estado real (cierre verificado el 2026-11-29, supersede a la redacción «solo diseño / compresión suspendida»):** el script `proteger_lineas_normativas.py` **v2 quedó APROBADO** — defecto invertido, **opción B** (decisión de Sergio; recomendación de Claude) — con **regresión 7/7** sobre la pasada del 2026-11-29, auditoría de Claude cerrada (procedencia obligatoria sin comodín, no-UTF-8 = código 2, exención de narración verificada 27/27) y juicio de Gemini hecho con las normas reubicadas. En consecuencia, la **compresión quedó REACTIVADA solo sobre narración** (secciones declaradas de narración por la lista cerrada de `compresion_de_instrucciones`); fuera de esas secciones toda línea está protegida byte por byte. El control de versiones sigue corriendo por diff y grep ejecutados en el turno. Fuente: `compresion_de_instrucciones` §«Protección de líneas normativas» y cierre de Claude del 2026-11-29 asentado en la memoria del chat «Equipo de IAs».
-
+Norma vigente desde el 2026-11-29. **Estado real:** el script `proteger_lineas_normativas.py` v2 quedó APROBADO (opción B) y la **compresión quedó REACTIVADA solo sobre narración** declarada; fuera de esas secciones toda línea está protegida byte por byte. El control de versiones sigue corriendo por diff y grep ejecutados en el turno. El detalle verificable del cierre (regresión 7/7, exención 27/27, juicio de Gemini) vive en `anexos/estado-del-mecanismo-2026-11-29.md`. Fuente: `compresion_de_instrucciones` §«Protección de líneas normativas».
 ## Precedentes
 
 - **Falla 1 (2026-11-27)**: derogación unilateral de una norma vigente sin orden de Sergio — su detección por diff es este control.
