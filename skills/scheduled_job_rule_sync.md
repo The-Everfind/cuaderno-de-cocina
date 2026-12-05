@@ -13,6 +13,7 @@
 ## Rewrite each body with the full current rule
 
 - Copy the complete current rule text into each affected body with `cron.update` — never only the rule's name, a file path, or a phrase like "as agreed".
+- The `.md` files under `crons/` (and `workspace/cron.d/`, `workspace/system-cron.d/`) are READ-ONLY PROJECTIONS of the saved definitions: editing them with file tools changes nothing the job executes, and a grep over those files proves only that the projection changed. The sync is done only when `cron.view` on the saved body shows the new text. (Verified the hard way on 2026-12-03: a night of file edits left all 12 TBP bodies stale; the next day's runs executed the superseded rule.)
 - Remove the superseded wording in the same edit — old tool names, old formats, old closing lines, old fallback rules — so the body carries one version of each instruction.
 - After the update, read each rewritten body back with `cron.list` and confirm the new text is present and the old text gone before reporting the sync done.
 - After the last edit, search all bodies once more for the superseded terms; list any job still carrying them as an open item with its job name, never as done.
