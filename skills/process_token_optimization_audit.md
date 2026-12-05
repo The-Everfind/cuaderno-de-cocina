@@ -37,4 +37,4 @@ Complementa a `token_efficient_flow` (que elige la ruta barata para una tarea pu
 
 ## Precedente fundacional (2026-11-28)
 
-La ronda 1 de arbitraje del rehacer de Character.AI y CISA pasó 10 versiones a Grok por 2 noticias: el mismo juicio repetido por idioma y canal, con la foto re-juzgada en cada variante — de ahí la demora que Sergio reclamó. Corrección del mismo día (`arbitro_universal`, «Cobertura por riesgo nuevo»): una auditoría externa por noticia, traducciones de Jarvis, foto juzgada una vez — de 10 juicios a 2 por noticia, mismo listón.
+La ronda de arbitraje que pasó 10 versiones a Grok por 2 noticias (el mismo juicio repetido por idioma y canal) y su corrección — una auditoría externa por noticia, foto juzgada una vez — viven íntegros en `anexos/precedente-fundacional-2026-11-28.md`; es la justificación asentada de la caza de multiplicadores del §Cómo se audita.
