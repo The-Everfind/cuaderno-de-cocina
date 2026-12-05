@@ -25,10 +25,7 @@ Toda actualización dispara una pasada de compresión sobre los textos que toca:
 
 ## Precedentes
 
-- **Optimízate, 2026-11-27 (verificado):** la consolidación fusionó duplicados en su fuente única y dejó 413 reglas únicas con pérdida cero — compresión como pasada de sistema, no de pieza.
-- **El asiento compacto (2026-11-29):** `procedimiento_probado_primero` ya exigía registrar lo que funciona como lista compacta verificable, no narración; esta skill lo extiende a todo texto de instrucción.
-- **Redundancia por diseño (2026-11-27):** los protocolos primarios viven duplicados en MEMORY.md y SOUL.md porque el runtime inyecta ambos por separado.
-
+Los precedentes íntegros (Optimízate 2026-11-27 · el asiento compacto 2026-11-29 · redundancia por diseño 2026-11-27) viven en `anexos/precedentes.md` de esta skill; la redundancia por diseño además rige en el §Límites siguiente.
 ## Límites
 
 - **Redundancia por diseño NO se comprime:** los protocolos primarios viven duplicados en MEMORY.md y SOUL.md porque el runtime inyecta ambos por separado — esa duplicación NO se comprime: sostiene la operatividad en dos superficies independientes. Comprimir sin mirar quién consume cada copia rompe el sistema.
