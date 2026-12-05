@@ -51,7 +51,7 @@
 - La escalera de esta skill rige también para TODO rol del board (productor, juez, árbitro final, firmante) en cualquier frente, no solo para proveedores de publicación. El mapeo rol × tarea con titular + contingencia 1 + contingencia 2 vive en `~/workspace/board-arquitectura/files/plan-contingencia-board-v1.md` y `flujo-roles-board-v1.md`; esta skill manda la conducta, no repite la tabla.
 - **El descenso es automático y no espera orden de Sergio ni de nadie**: al primer disparador verificado (cuota agotada, 429, límite de mensajes, caída, verificación, no respuesta en ventana), el rol pasa al siguiente nivel en la misma corrida y el trabajo sigue. Pedir permiso para descender es una falla de aplicación de esta skill.
 - Cada descenso se registra en el expediente de la corrida (rol, nivel caído, causa, relevo, hora) y el panel de tareas se actualiza en el mismo acto; a Sergio le llega el REPORTE del descenso ya hecho, no una consulta.
-- Solo el fallo de los tres niveles de un rol escala a Sergio, con el estado exacto. Precedente fundacional (2026-11-30): Claude cayó por su límite (hasta 15:20 PT) y Grok por el suyo, y Sergio tuvo que ordenar el descenso a mano dos veces — esa orden manual es la última: desde este asiento, el descenso corre solo.
+- Solo el fallo de los tres niveles de un rol escala a Sergio, con el estado exacto. Precedente fundacional (descenso ordenado a mano dos veces, 2026-11-30): `anexos/precedentes-reemplazo.md`.
 
 ### Principio general — ninguna IA es irremplazable (orden de Sergio, 2026-11-30 18:07 PT)
 
@@ -62,18 +62,14 @@
 
 ### Regla Claude — reemplazo al 100 %, jamás esperar (orden de Sergio, 2026-11-30 18:05 PT)
 
-- **Nunca se espera a Claude, en ningún caso.** Su cuota gratuita se acaba muy rápido y se va a acabar todo el tiempo: Claude NUNCA es un punto de espera de ningún frente, firma, arbitraje ni entrega.
-- Al primer disparador (límite, cuota, no respuesta), la contingencia de su rol actúa **inmediatamente** y el suplente **lo reemplaza al cien por ciento**: su firma, veredicto o decisión es **definitiva y cierra el asunto con plena validez** — no es provisional ni queda «pendiente de la firma de Claude».
-- Que Claude vuelva después no reabre, no bloquea ni condiciona nada: su aporte tardío, si llega, se registra como anexo y no cambia el cierre.
-- Ninguna tarea puede quedar estacionada con un faltante del tipo «firma de Claude cuando vuelva» o «retoma a la hora X»: ese faltante es una mala aplicación de esta skill. El frente se cierra con el suplente y el tablero se actualiza en el mismo acto.
-- Precedente (2026-11-30): la tarea «Claude — partes 5 a 18 y firma de la convergencia JCES» quedó en 35 % esperando la firma definitiva de Claude horas después de vencido su límite; Sergio lo detectó en el tablero y fijó esta regla. La firma suplente de ChatGPT (FIRMO CON OBSERVACIONES) quedó como cierre definitivo del JCES.
+- **Nunca se espera a Claude, en ningún caso.** Su cuota gratuita se acaba muy rápido: Claude NUNCA es punto de espera de ningún frente, firma, arbitraje ni entrega. Al primer disparador rige el principio general de arriba — reemplazo inmediato al 100 %, definitivo — y su aporte tardío se registra como anexo, sin reabrir nada. Precedente (firma JCES, 2026-11-30): `anexos/precedentes-reemplazo.md`.
 
 ### Paso final de la escalera — reemplazar o excluir, en ese orden (orden de Sergio, 2026-12-01)
 
 - **Orden fijo: (1) REEMPLAZAR** al 100 % por el siguiente nivel (rige el principio general) **; (2) si no es reemplazable** — sin alternativa verificada para ese rol, o el rol exige a esa IA en concreto — **EXCLUIRLA de la operación**: sale del quórum, de los votos esperados y de toda ruta crítica, y la corrida cierra sin ella.
 - **Nunca se espera eternamente a una IA que no responde**: ningún asiento queda «en búsqueda» indefinida ni ninguna tarea estacionada «a la espera de» una caída; la decisión se registra en el expediente (IA, rol, paso, causa, hora).
 - La exclusión es de la OPERACIÓN, no baja del asiento (convive con «ninguna IA se elimina», 2026-12-01): la IA vuelve cuando responda; mientras tanto no bloquea.
-- Precedente: el asiento de Copilot quedó detenido porque su veredicto dependía de su propia respuesta, que nunca llegó; Sergio ordenó cerrar esa lógica.
+- Precedente: el asiento de Copilot quedó detenido porque su veredicto dependía de su propia respuesta, que nunca llegó; Sergio ordenó cerrar esa lógica. Estado actual del asiento: Copilot — DE BAJA de todos los sistemas (orden de Sergio, 2026-12-01, tras el veredicto del mini board); reapertura solo como caso nuevo si Microsoft abre ruta oficial para cuentas personales y Jarvis la demuestra con prueba real completa. (La baja es de ese asiento y no cambia esta regla: la exclusión de la operación sigue sin ser baja para las demás.)
 
 ## Qué NO hacer
 
