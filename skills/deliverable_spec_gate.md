@@ -54,6 +54,12 @@
 - Before building any interactive deliverable (calculator, tool, widget, form), write the expected-answers table first: the known results computed outside the tool — normal case, zero, empty, maximum/extreme and decimal cases.
 - The deliverable passes only when the built tool reproduces every expected answer exactly; a mismatch is a failed gate item, fixed and re-run like any other. (Format distilled from «Smarter with AI — 12 Claude Cheat Sheets», p. 3, applied by Sergio's order, 2026-11-29.)
 
+## No internal descriptions inside the product (Sergio, 2026-12-04)
+
+- NO deliverable or product (web, program, panel, page, document) carries the builder's internal descriptions: no text describing the builder's own flows, no meta-descriptions of the form "this module is…", "this section shows…", "here you can…". Those descriptions are surplus inside the product; they live only in internal documents, in an answer when Sergio asks, or in a tutorial he requests.
+- The product carries only its own professional titles and content, in professional, impersonal language: third person, no first person, no addressing the reader as "tú" in product copy (signed marketing copy Sergio approved verbatim is exempt, word for word).
+- Gate: run `sin_descripciones_internas.py` (this skill's folder) over the deliverable's text-bearing files before presenting; exit 1 = fail — remove or rewrite every flagged line and re-run until exit 0. A flagged line survives only as a declared exception (tutorial or text Sergio asked for explicitly), named in the delivery note.
+
 ## Present the result
 
 - Send each new version under a new file name with a version suffix, so the user never sees a cached copy of the previous one.
