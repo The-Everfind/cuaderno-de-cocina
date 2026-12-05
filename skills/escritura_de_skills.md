@@ -17,6 +17,12 @@ La forma más eficiente de escribir una skill es el menor texto que opera igual,
 7. **La prueba es la operatividad, no el tamaño.** Lista de ida y vuelta: cada conducta de la versión anterior tiene su línea en la nueva; si falta una, no es eficiencia, es pérdida, y se restaura. Toda skill nueva o tocada pasa su test de activación fechado en `~/workspace/mecanismo-aplicacion/pruebas-activacion-skills.md`.
 8. **Reemplazo en el mismo sitio y propagación en el mismo acto.** La versión nueva sustituye a la vieja en su archivo — una sola versión vigente por regla — y se distribuye al panel y a los conectores en la misma pasada, por `propagacion_actualizaciones_skills`.
 
+## Desduplicación y contradicciones — paso previo obligatorio (Sergio, 2026-12-04)
+
+- ANTES de crear una skill: correr `dedupe_check.py` (esta carpeta) con el nombre y el tema propuestos. Exit 1 = ya existe una skill candidata del mismo tema: NO se crea otra — se enmienda la existente (reemplazo en el mismo sitio, punto 8).
+- Revisión de contradicciones en el mismo acto: la regla nueva se contrasta contra las skills rectoras del dominio; si contradice una vigente, manda la orden más reciente de Sergio y el conflicto + su resolución quedan escritos en la skill enmendada.
+- Sin la corrida del script registrada, la creación no arranca.
+
 ## Procedencia de toda norma (ajuste 17, 2026-11-29)
 
 Toda norma lleva su procedencia escrita: **orden de Sergio, con fecha y cita**, o **propuesta de Jarvis**. Una norma de Jarvis no se declara absoluta ni se atribuye a la casa sin una orden de Sergio que la ratifique. Al escribir o enmendar una skill, cada prohibición y cada bloqueante queda con su procedencia en el texto o en su precedente citado; `integridad_normativa` verifica que ninguna prohibición ni bloqueante quede sin procedencia. (Origen: el «prohibido absoluto» de FOTO-04 figuraba como norma de la casa sin orden de Sergio que lo fijara — Sergio: «Ese no he sido yo».)
@@ -30,9 +36,7 @@ Toda norma lleva su procedencia escrita: **orden de Sergio, con fecha y cita**, 
 
 ## Precedentes
 
-- **Compresión total (2026-11-29) — PRECEDENTE CORREGIDO el 2026-11-30:** se retira la afirmación original «sin perder ni una conducta», **contradicha por la falla 16** (una pasada de compresión alteró tres normas en una skill y la verificación del productor la declaró limpia) **y por los 7 hallazgos de la regresión** del script de protección. Lo verificado es lo contrario: la compresión sin protección perdía conductas; la protección v2 (opción B, regresión 7/7) es la condición que la hizo reactivable, y solo sobre narración.
-- **La base vieja en los cinco conectores (2026-11-29):** el costo de reimprimir en vez de citar: una enmienda distribuida al panel mientras cinco documentos operaban con la versión anterior.
-
+Los precedentes íntegros (la compresión total corregida el 2026-11-30 y la base vieja en los cinco conectores, 2026-11-29) viven en `anexos/precedentes.md` de esta skill; el segundo vive además en `propagacion_actualizaciones_skills` §Precedentes.
 ## Límites
 
 - No reemplaza a `compresion_de_instrucciones` (la pasada sobre lo existente) ni a `propagacion_actualizaciones_skills` (la distribución): esta skill fija la FORMA de escribir; aquellas ejecutan su parte y se citan, no se duplican.
