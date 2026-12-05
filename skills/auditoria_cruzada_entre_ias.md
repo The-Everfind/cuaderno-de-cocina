@@ -20,6 +20,7 @@ Ningún problema del sistema se resuelve con la opinión de una sola IA ni con l
 - Chats dedicados por IA y por auditoría: no se mezcla con distribuciones ni con arbitrajes de piezas.
 - Todo en paralelo: cada ronda se lanza a todas las IAs disponibles a la vez; una IA topada por su límite entra cuando se levante, sin detener a las demás (ritmo anti-límite: no forzar).
 - Texto plano pegado en planes gratuitos (regla de solo texto de `gestor_ias_conectores`); a Perplexity el paquete va autocontenido en cada auditoría, porque no persiste entre conversaciones.
+- **COMPUERTA DE PAQUETES (2026-12-04, estándar firmado del board de prompts):** todo encargo a otra IA desde esta skill pasa antes por ~/workspace/contexto-completo-prompts/validar_paquete.py; sin paquete válido, no hay despacho. El estándar íntegro vive SOLO en su sede única, la skill contexto_completo_prompts: esta línea es puntero y regla breve, no el texto. **DUPLICACIÓN_AUTORIZADA_MOTIVADA (L-10, 2026-12-04): autorizada solo para esta cita corta; el bloque completo vive únicamente en su sede, la skill `contexto_completo_prompts`.**
 - Los resúmenes que Jarvis cruza son fieles: incluyen los autoataques y las concesiones, y no omiten lo que incomoda al propio Jarvis — el problema presentado suele ser suyo.
 - Ninguna ronda se declara cerrada sin la respuesta íntegra de la IA en la mano: un «enviado» no es un dictamen.
 
