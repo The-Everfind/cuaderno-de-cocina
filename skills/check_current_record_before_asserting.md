@@ -1,8 +1,10 @@
 # Check the Current Record Before Asserting
 
+**Versión: v1.1.0 — 2026-12-09 (v1.1.0: sección «Contrast email news against its source before reporting it» agregada por orden de Sergio del 2026-12-09; v1.0.0: marca agregada en la auditoría total de sistemas, frente B, sin historial de versiones previo en la skill)**
+
 ## Activation scope
 
-- **YES:** before stating, reporting or asking any datum about the user or his record (dates, appointments, statuses, decisions, people, devices, counts and metrics), and before relaying a delegated session's or scheduled run's report. **NO:** for executing already-approved work that asserts no datum, such as publishing a closed piece or running an already-verified step.
+- **YES:** before stating, reporting or asking any datum about the user or his record (dates, appointments, statuses, decisions, people, devices, counts and metrics), and before relaying a delegated session's or scheduled run's report, and before reporting any news taken from an email. **NO:** for executing already-approved work that asserts no datum, such as publishing a closed piece or running an already-verified step.
 - **House home for Research & Evidence on the user's record:** this skill is where source-checking, separating facts from inferences and labelling unverified claims live for anything about the user; external research runs through the system `wide-research` skill under the same standard.
 
 ## Search the current record first
@@ -24,6 +26,19 @@
 - State only what the source shows: a profile with no photo is reported as having no photo; a settings path is given only when the current interface or official documentation confirms it.
 - Label anything unverified as unverified or leave it out, and name the open check; leave an unconfirmable detail as a question for the event itself rather than asserting it.
 - Refuse to confirm a user suggestion that contradicts the record or the source's arithmetic; show the recorded value and the reason instead.
+
+## Contrast email news against its source before reporting it (added 2026-12-09)
+
+Sergio's orders, verbatim (2026-12-09): «Antes de dar una noticia de correo se contrasta» · «Revisa cada pago, no me des información sin contrastar» · «Tienes que ver vigencia» · «Para ver si sigue vigente, si no se avisa que ya se pagó» · «O ya se realizó la solicitud».
+
+- Disparador: toda revisión o reporte de correos que mencione pagos, cobros, solicitudes o trámites exige contraste de vigencia contra la fuente primaria antes de darse como noticia.
+- Applies to every email review, triage summary or report that names a payment, charge, request or procedure: nothing taken from an email is reported as news until it is contrasted against its primary source — the account, statement, portal or record itself, never the email alone.
+- For each payment, charge, request or procedure an email mentions, check its real status as of today and close it with exactly one verdict:
+  - **SIGUE VIGENTE** — still outstanding or pending: the amount and the deadline exactly as the primary source shows them.
+  - **YA SE PAGÓ / YA SE REALIZÓ** — already settled or completed: the date the payment was applied or the request was carried out, per the source.
+  - **NO VERIFICABLE** — no primary source could be read: state the limit plainly; never fill the gap from the email itself.
+- An email reporting a failed charge, an expiry or a pending action is a lead, not a fact: a later retry, payment or completion may already have settled it. The source decides, and a settled item is reported as settled — never re-alarmed as pending.
+- Money contrasts follow `financial-planning`: statement balance ≠ current balance, posted ≠ pending, scheduled ≠ applied; name the cut-off date of every source used.
 
 ## Verify counts, metrics and delegated reports
 
@@ -59,3 +74,7 @@ Estado: VIGENTE desde el 2026-12-04. Auditoría: mini board del 2026-12-02 — P
 ## Impugn certifications that contradict the artefact (added 2026-11-28)
 
 - When a delegated report or a judge's certification contradicts the artefact it judged, impugn it before anything ships: compare the certification line against the artefact itself, word by word, and refuse to record a gate line the artefact does not support. (Precedent 2026-11-28: Grok certified «TITULAR-06 PASA (nombre: CISA)» over a headline containing no proper name at all — it judged the context, not the headline; the deterministic layer caught it and the republication waited for a headline that actually passes.)
+
+## Base metodológica
+
+**B12 · Verificación antes de afirmar.** Verificar en el registro vigente o en la fuente primaria antes de afirmar se asienta en la **práctica documentada de verificación contra fuente primaria** del periodismo de verificación (Verification Handbook, European Journalism Centre) y del método científico: ninguna afirmación sin contraste con su fuente. Base rastreada en el acta t287, §3-B12. Asentado por la tarea 288 (2026-12-08); no cambia ningún método.
