@@ -1,6 +1,6 @@
 # Check the Current Record Before Asserting
 
-**Versión: v1.2.0 — 2026-12-09 (v1.2.0: cuarto veredicto ANULADO / CANCELADO agregado a la sección de correos — hueco detectado por Claude en su acuse de propagación de la v1.1.0 y aprobado por Sergio el 2026-12-09; v1.1.0: sección «Contrast email news against its source before reporting it» agregada por orden de Sergio del 2026-12-09; v1.0.0: marca agregada en la auditoría total de sistemas, frente B, sin historial de versiones previo en la skill)**
+**Versión: v1.2.1 — 2026-12-09 (v1.2.1: precisión sobre «reversed» en el veredicto ANULADO / CANCELADO — un pago revertido o devuelto no cancela la deuda; observación de Claude en su acuse de la v1.2.0, aplicada por Jarvis el 2026-12-09; v1.2.0: cuarto veredicto ANULADO / CANCELADO agregado a la sección de correos — hueco detectado por Claude en su acuse de propagación de la v1.1.0 y aprobado por Sergio el 2026-12-09; v1.1.0: sección «Contrast email news against its source before reporting it» agregada por orden de Sergio del 2026-12-09; v1.0.0: marca agregada en la auditoría total de sistemas, frente B, sin historial de versiones previo en la skill)**
 
 ## Activation scope
 
@@ -37,6 +37,7 @@ Sergio's orders, verbatim (2026-12-09): «Antes de dar una noticia de correo se 
   - **SIGUE VIGENTE** — still outstanding or pending: the amount and the deadline exactly as the primary source shows them.
   - **YA SE PAGÓ / YA SE REALIZÓ** — already settled or completed: the date the payment was applied or the request was carried out, per the source.
   - **ANULADO / CANCELADO** — voided, reversed or cancelled per the primary source: the date it was voided or cancelled. A cancelled item is neither outstanding nor settled: never force it into SIGUE VIGENTE or YA SE PAGÓ / YA SE REALIZÓ.
+  - A reversed or returned payment does not cancel the debt: if the source still shows it owed, the verdict is SIGUE VIGENTE.
   - **NO VERIFICABLE** — no primary source could be read: state the limit plainly; never fill the gap from the email itself.
 - An email reporting a failed charge, an expiry or a pending action is a lead, not a fact: a later retry, payment or completion may already have settled it. The source decides, and a settled item is reported as settled — never re-alarmed as pending.
 - Money contrasts follow `financial-planning`: statement balance ≠ current balance, posted ≠ pending, scheduled ≠ applied; name the cut-off date of every source used.
