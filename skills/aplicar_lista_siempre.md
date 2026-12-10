@@ -1,3 +1,9 @@
+# DEROGADA — aplicar_lista_siempre (2026-12-07)
+
+**DEROGADA el 2026-12-07 — fusionada en `compuerta_de_skills` (tarea 230, Flujo Delta v1.0.0). NO INVOCAR.** Esta copia del repositorio queda solo como registro histórico; el texto original se conserva intacto debajo.
+
+---
+
 # Aplicar la Lista Maestra de «Siempre» y el Flujo de Entrega
 
 Skill de aplicación obligatoria: existe para que las reglas aprendidas se APLIQUEN al ejecutar, no solo estén guardadas. Por la optimización híbrida (Sergio, 2026-11-14), NO reimprime la lista: apunta a los documentos canónicos y define solo el gesto de aplicación.
