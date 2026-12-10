@@ -1,3 +1,9 @@
+# DEROGADA — vigilancia_de_silencio (2026-12-07)
+
+**DEROGADA el 2026-12-07 — fusionada en `guardian_sistema` (tarea 230, Flujo Delta v1.0.0). NO INVOCAR.** Esta copia del repositorio queda solo como registro histórico; el texto original se conserva intacto debajo.
+
+---
+
 # Vigilancia de silencio — detectar lo que no ocurrió
 
 Define y mantiene los trabajos que detectan la AUSENCIA: trabajos programados deshabilitados en silencio, publicación ausente a su hora, sesiones delegadas sin avance, escalones de relevo caídos — con mensaje diario de «todo en orden» cuando no hay novedad — p. ej. «¿por qué amaneció sin publicar?» o «revisa que ningún guardián quedó apagado tras el incidente». Corre por cron o gancho, nunca por decisión de Jarvis en el turno. NO usar para reaccionar a un fallo dentro de una corrida (rige `provider_quota_contingency_ladder`), ni para propagar reglas a los cuerpos de los trabajos (rige `scheduled_job_rule_sync`), ni para juzgar piezas (rige `arbitro_universal`): esta skill vigila lo que no pasó; no repara ni juzga.
