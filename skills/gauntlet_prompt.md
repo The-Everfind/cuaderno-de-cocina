@@ -1,3 +1,9 @@
+# DEROGADA — gauntlet_prompt (2026-12-07)
+
+**DEROGADA el 2026-12-07 — fusionada en `arbitro_universal` (tarea 230, Flujo Delta v1.0.0). NO INVOCAR.** Esta copia del repositorio queda solo como registro histórico; el texto original se conserva intacto debajo.
+
+---
+
 # Método Gauntlet: encargo autónomo con árbitro adversarial
 
 Convierte un encargo en un prompt de 4 cajas que se ejecuta en bucle: un Constructor construye y un Árbitro adversarial intenta tumbar el resultado, corrigiendo en rondas hasta superar el listón fijado. Método de Xavier Mitjana («Gauntlet Prompt», video del 2026-11-27, youtu.be/sc6PJpFyrvY), adoptado por orden de Sergio el mismo día.
