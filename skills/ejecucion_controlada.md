@@ -1,3 +1,9 @@
+# DEROGADA — ejecucion_controlada (2026-12-07)
+
+**DEROGADA el 2026-12-07 — fusionada en `compuerta_de_skills` (tarea 230, Flujo Delta v1.0.0). NO INVOCAR.** Esta copia del repositorio queda solo como registro histórico; el texto original se conserva intacto debajo.
+
+---
+
 # Ejecución controlada — las obligaciones críticas como precondiciones, no como recuerdos
 
 Arquitectura adoptada por el board para las operaciones críticas de Jarvis: registro de contratos generado por script, compuertas por herramienta que imponen las precondiciones, cola de salida con autorización fresca ligada al artefacto, monitor de evidencia sobre fuentes que Jarvis no escribe y auditor independiente selectivo — p. ej. «¿esto ya tiene compuerta o es solo una skill de texto?» o «¿qué cobertura real tiene esta superficie?». NO usar para juzgar piezas (rige `arbitro_universal`) ni para correr la metodología entre IAs (rige `auditoria_cruzada_entre_ias`).
