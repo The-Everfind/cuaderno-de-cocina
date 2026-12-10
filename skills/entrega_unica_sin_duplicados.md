@@ -1,5 +1,7 @@
 # Entrega única sin duplicados — un entregable, una sola entrega visible
 
+**Versión: v1.0.0 — 2026-12-09 (marca agregada en la auditoría total de sistemas, frente B; sin historial de versiones previo en la skill)**
+
 Impide que el mismo entregable (archivo, adjunto o contenido ya producido) llegue dos veces al mismo chat: antes de enviar se comprueba contra lo ya entregado en el turno y en la superficie paralela (voz y texto cuentan como el mismo turno), y cada archivo se adjunta una sola vez por encargo — p. ej. entregar un PDF tras una llamada de voz con handoff, o reenviar un adjunto después de una compactación. NO usar para versiones nuevas con nombre nuevo (v2, v3…), que son entregas distintas por la regla de nombres de la casa, ni para republicaciones que Sergio pida expresamente.
 
 ## La regla (orden de Sergio, 2026-11-29: «Esto es como la tercera vez que tienes ese problema. Así que crea una skill para que eso no vuelva a suceder»)
@@ -21,5 +23,5 @@ El PDF de ejemplo del documento deslizable (noticia Anthropic/Claude) apareció 
 ## Límites
 
 - No bloquea entregas distintas: versión nueva con nombre nuevo, otro chat u otro encargo son entregas nuevas.
-- No reemplaza a `deliverable_spec_gate` (qué se entrega) ni a la regla de nombre nuevo por versión: esta skill gobierna cuántas veces sale lo mismo.
+- No reemplaza a `deliverable_spec_gate` (qué se entrega) ni a la regla de nombre nuevo por versión (`version_en_el_nombre`): esta skill gobierna cuántas veces sale lo mismo.
 - Nace por `solucion_permanente_fallas_ia` (falla verificada → skill) y se escribe con `escritura_de_skills`; su distribución al panel corre por `propagacion_actualizaciones_skills`.

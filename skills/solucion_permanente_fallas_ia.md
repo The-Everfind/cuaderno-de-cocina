@@ -1,5 +1,7 @@
 # Solución permanente de fallas de IAs — toda falla verificada termina en skill
 
+**Versión: v1.0.0 — 2026-12-09 (marca agregada en la auditoría total de sistemas, frente B; sin historial de versiones previo en la skill)**
+
 Cuando una IA del panel (Grok, Gemini, ChatGPT, Perplexity, NotebookLM), un árbitro por conector, un subagente o el propio Jarvis falla en un encargo, la falla se corrige UNA vez en la pieza y PARA SIEMPRE en la instrucción: se crea o se enmienda la skill que gobierna esa tarea, con el precedente asentado y el mecanismo que hace cumplir la corrección, y se aplica a la IA que falló y a Jarvis si el mismo fallo le es posible — p. ej. «Grok volvió a inventar evidencia en su dictamen» o «la corrida falló por lo mismo de ayer». NO usar para errores aislados sin riesgo de repetición (un typo único no hace skill) ni para bloqueos externos de cuota o caída de proveedor, que ya rige `provider_quota_contingency_ladder`.
 
 ## La regla (orden de Sergio, 2026-11-29)
@@ -38,4 +40,4 @@ Ninguna falla de una IA se arregla solo en la pieza. Toda falla detectada y veri
 
 - No se crean skills por ruido: un fallo único, sin patrón y sin riesgo de repetición creíble, se corrige en la pieza y se anota; la skill nace cuando la repetición es posible o el costo de repetir es alto.
 - Ninguna enmienda baja un listón vigente ni relaja una compuerta: la solución permanente arregla la falla, no el estándar.
-- Esta skill no reemplaza a `arbitro_universal` (quién juzga y cómo) ni a `gauntlet_prompt` (cómo se produce): gobierna qué pasa DESPUÉS de que cualquier IA falla — que el fallo no pueda volver a ocurrir igual.
+- Esta skill no reemplaza a `arbitro_universal` (quién juzga, cómo y con qué formato de brief — el de las 4 cajas heredado de la derogada `gauntlet_prompt`): gobierna qué pasa DESPUÉS de que cualquier IA falla — que el fallo no pueda volver a ocurrir igual.

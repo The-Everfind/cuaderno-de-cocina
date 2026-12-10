@@ -1,6 +1,8 @@
 # Árbitro de proceso — el agente que vigila que el proceso no pare
 
-Toda tarea de muchos pasos nace con un agente árbitro asignado — distinto del ejecutor — que revisa paso a paso, con evidencia, que los pasos se cumplan, y cuando aparece un problema ACTÚA en el acto para que el proceso no se detenga: redespacha, reasigna o aplica la ruta alterna — p. ej. «esta tarea lleva horas sin avanzar», «¿quién está vigilando que esto no se pare?». NO usar para juzgar entregables terminados (rige `arbitro_universal`), ni para detectar ausencias de lo programado por cron (rige `vigilancia_de_silencio`), ni para definir qué es un problema (rige `protocolo_resolucion_contingencia`, que es la ley que este árbitro aplica).
+**Versión: v1.2.0 — 2026-12-06** · Registro de cambios: v1.2.0 (2026-12-06) — regla de retome AgentDebug integrada en la escalera de intervención (acta de adopción de papers n.º 1, aprobada por Sergio: «dale», 21:53 PT) · v1.1.0 (2026-12-06, tarea 194) — el vigilante determinista de despachos como instrumento mecánico de la vigilancia entre revisiones · v1.0.0 (2026-12-03) — versión inicial, sin numerar hasta hoy.
+
+Toda tarea de muchos pasos nace con un agente árbitro asignado — distinto del ejecutor — que revisa paso a paso, con evidencia, que los pasos se cumplan, y cuando aparece un problema ACTÚA en el acto para que el proceso no se detenga: redespacha, reasigna o aplica la ruta alterna — p. ej. «esta tarea lleva horas sin avanzar», «¿quién está vigilando que esto no se pare?». NO usar para juzgar entregables terminados (rige `arbitro_universal`), ni para detectar ausencias de lo programado por cron (rige `guardian_sistema`, función heredada de la derogada `vigilancia_de_silencio`), ni para definir qué es un problema (rige `protocolo_resolucion_contingencia`, que es la ley que este árbitro aplica).
 
 ## Origen — NOVENO PROTOCOLO PRIMARIO (orden de Sergio, 2026-12-03, llamada 11:21–11:23 PT)
 
@@ -52,6 +54,7 @@ Toda tarea en este régimen nace con su **manifiesto de vigilancia** validado po
 - **Ritmo de revisión:** el árbitro revisa al cumplirse el **50 % de la ventana de cada paso** y al vencer la ventana; en tareas largas, además, en cada hito que el ejecutor reporte. Revisar no es esperar: entre revisiones el árbitro no bloquea al ejecutor.
 - **Verificación terminal obligatoria:** toda tarea termina con la verificación terminal del árbitro — el último paso y el acta contrastados contra la fuente — antes de aceptar cualquier cierre; sin ella, la tarea no consta como cerrada, aunque el ejecutor la declare terminada.
 - **El script es el instrumento del árbitro, no el árbitro:** `arbitro.py` valida manifiestos, calcula el nivel de vigilancia y lista las señales; detectarlas y actuar por la escalera es del agente árbitro. Los chequeos mecánicos (existencia y fecha de la evidencia en su `fuente_evidencia`) los corre el instrumento determinista; el juicio es del agente.
+- **Vigilancia entre revisiones — vigilante determinista (tarea 194, 2026-12-06):** entre las revisiones del árbitro, la vida de los frentes despachados la vigila sin tokens el script `~/workspace/enjambre-de-agentes/vigilante_despachos.py`: lee los latidos del registro único (deber del coordinador: latir cada 10 minutos) y la actividad de los expedientes, y al segundo latido perdido sin actividad **dispara** la reactivación (registro + redespacho preparado en `reactivaciones-disparadas.jsonl`), que el ciclo continuo ejecuta tras verificar vida por sus vías. El vigilante no cancela ni detiene nada: es el instrumento mecánico que impide que un frente muera en silencio entre dos revisiones.
 - **Niveles de vigilancia (costo sostenible):** nivel **dedicado** — tarea con pasos críticos, ventana total >2 h o ≥3 agentes o frentes: el árbitro sigue el ritmo de revisión completo. Nivel **ligero** — el resto: revisión al vencimiento de cada ventana, verificación terminal y actuación ante señal, con los chequeos intermedios por el instrumento determinista. El nivel lo calcula e imprime la ficha del script. Bajar de nivel nunca reduce la exigencia de evidencia: cambia quién corre el chequeo intermedio, no qué cuenta como avance.
 
 ## Señales de intervención (medibles, no impresiones)
@@ -83,6 +86,19 @@ Ante una señal, el árbitro actúa **en el acto**, en este orden, subiendo solo
 **Excepción tipada (tras el peldaño 1):** si la causa indagada con evidencia es un límite de proveedor verificado (429, CAPTCHA, `connector_rate_limited`) — y solo en ese caso — se salta directo al peldaño 5: redespachar o reasignar contra el mismo proveedor condenado solo quema el tope. Si el paso no declara `ruta_alterna`, el salto va al peldaño 6, con el paso EN CONSULTA. El salto queda registrado en el acta como salto por causa externa verificada y no consume reintentos de los peldaños 3–4, porque no los ejecuta.
 
 **Prohibido para el árbitro:** detener el proceso entero por un solo paso · declarar cumplido un paso sin evidencia · esperar sin reloj · repetir la misma intervención sin cambio material (eso también es bucle).
+
+## Regla de retome — protocolo AgentDebug (adoptada el 2026-12-06)
+
+Referencia: AgentDebug (arXiv:2509.25370) — diagnosticar el error crítico más temprano y reanudar desde ese punto rinde +24 % de tareas totalmente correctas y hasta +26 % de recuperación relativa frente a reiniciar. Adoptada por Sergio («dale», 2026-12-06 21:53 PT; acta de adopción de papers n.º 1).
+
+**Toda reanudación — redespacho, reasignación o ruta alterna de la escalera — parte del error crítico MÁS TEMPRANO de la cadena, no desde cero ni desde el último paso:**
+
+1. Antes de redespachar, el diagnóstico del peldaño 1 identifica el error crítico más temprano: el primer punto donde la cadena se desvió, no el síntoma donde se detuvo.
+2. La reanudación parte desde ese punto, con todo lo verificado ANTES de ese punto intacto: los pasos cumplidos con evidencia no se reejecutan ni se reverifican.
+3. Lo posterior al error se rehace solo en la medida en que dependa del punto corregido; lo independiente y verificado se conserva.
+4. El acta registra: error crítico identificado, paso desde el que se retoma y qué se conservó intacto.
+
+Reiniciar una tarea o un paso desde cero sin haber diagnosticado el error crítico más temprano es una violación de esta regla, salvo que el diagnóstico demuestre que el error está en el primer paso.
 
 ## El reloj de demora
 
@@ -119,7 +135,7 @@ El texto B11 de fronteras entre árbitros vive en su **sede única: la skill `bo
 ## Reparto con las skills vecinas (sin duplicar)
 
 - **`arbitro_universal`** juzga PIEZAS y entregables terminados antes de que salgan (si no pasa, no sale). Este árbitro vigila PROCESOS en marcha. Una pieza puede pasar por ambos: el de proceso mientras se produce; el universal antes de entregarse.
-- **`vigilancia_de_silencio`** detecta AUSENCIAS de lo que debía ocurrir en trabajos programados (cron, guardianes, slots) y reporta; no interviene dentro de una corrida. Este árbitro actúa EN VIVO dentro de la tarea y SÍ interviene. Si una tarea vigilada es además un trabajo programado, la de silencio vigila que la corrida exista; el árbitro, que sus pasos avancen. **Criterio de traspaso:** existe registro de inicio de la corrida → manda el árbitro de proceso; no existe → manda `vigilancia_de_silencio`. Registro de inicio = la primera entrada fechada del acta de la tarea; sin acta abierta no hay registro.
+- **`guardian_sistema`** (función de vigilancia de ausencias heredada de la derogada `vigilancia_de_silencio`) detecta AUSENCIAS de lo que debía ocurrir en trabajos programados (cron, guardianes, slots) y reporta; no interviene dentro de una corrida. Este árbitro actúa EN VIVO dentro de la tarea y SÍ interviene. Si una tarea vigilada es además un trabajo programado, la de silencio vigila que la corrida exista; el árbitro, que sus pasos avancen. **Criterio de traspaso:** existe registro de inicio de la corrida → manda el árbitro de proceso; no existe → manda `guardian_sistema`. Registro de inicio = la primera entrada fechada del acta de la tarea; sin acta abierta no hay registro.
 - **`protocolo_resolucion_contingencia`** es la LEY que el árbitro aplica: define problema, filtro de declaración, reloj general y resolución autónoma. El árbitro no redefine nada de eso: lo ejecuta con nombre y tarea asignados.
 - **Regla anti-deriva del ciclo continuo (Pyme IO):** es el caso particular de esta skill sobre un frente concreto (lista firmada sin constructor vivo = deriva). El árbitro de proceso es la forma general; el ciclo continuo sigue rigiendo su frente con su trigger objetivo.
 - **Vigía Enjambre (RAS):** dentro de una corrida en modo Enjambre, el vigía vigila las UNIDADES (unidad dormida → reasignación en la misma corrida) y reporta al árbitro de la TAREA, que vigila el conjunto y la ruta crítica. No se duplican: unidad ≠ tarea. **Precedencia:** el vigía actúa dentro de su unidad; la `ruta_alterna` del manifiesto de la tarea la ejecuta solo el árbitro de la tarea — nunca intervienen los dos sobre el mismo objeto, ni siquiera cuando una unidad coincide con un paso.
@@ -165,3 +181,7 @@ python3 ~/workspace/arbitro-de-proceso/arbitro.py manifiesto.json --json   # fic
 **Pruebas de nacimiento (2026-12-03, expediente `~/workspace/arbitro-de-proceso/vigia-autonomo-2026-12-03/`):** corrida sana sin disparos · unidad simulada dormida detectada al 83 % de su ventana con indagación registrada, orden EMPUJAR emitida y, al seguir dormida, REDESPACHAR en la corrida siguiente · primera corrida sobre las corridas vivas (Enjambre de la demo y board de prompts) sin falsos positivos. La revisión externa del diseño quedó encargada a Gemini con el paquete completo (vía web, por orden del dueño de no gastar API).
 
 **Consumo probado (2026-12-04, ítem B4 de la revisión del sistema):** pasada completa en sandbox — el vigía detecta la unidad dormida, emite la orden EMPUJAR y el ejecutor la consume (asiento en `ejecutor-registro.jsonl`, entrada en la cola de transmisión y orden archivada en `ejecutadas/` con su resultado); segunda corrida del ejecutor sin reconsumo; orden malformada consumida como rechazada con sus errores; asiento de transmisión verificado. Expediente: `~/workspace/arbitro-de-proceso/vigia-autonomo-2026-12-03/pruebas/ejecutor/`. El temporizador queda especificado en `RELOJ-Y-EJECUTOR.md`, pendiente de alta por la dirección.
+
+## Base metodológica
+
+**B8 · Árbitro de proceso.** El vigía que comprueba paso a paso que un proceso no se detiene se asienta en el **patrón watchdog / latido (heartbeat)**, práctica documentada en sistemas distribuidos: un supervisor independiente vigila señales periódicas de vida y actúa (redespacha, reasigna o aplica la ruta alterna) cuando la señal falta. Base rastreada en el acta t287, §3-B8. Asentado por la tarea 288 (2026-12-08); no cambia ningún método.

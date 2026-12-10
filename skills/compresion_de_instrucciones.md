@@ -1,5 +1,7 @@
 # Compresión de instrucciones — el menor texto que opera igual
 
+**Versión: v1.0.0 — 2026-12-09 (marca agregada en la auditoría total de sistemas, frente B; sin historial de versiones previo en la skill)**
+
 Cada vez que se crea o se actualiza una skill, un procedimiento o un protocolo, se revisan los textos afectados y se comprimen: la instrucción queda con el menor texto posible, escrito de forma lógica y estructurada, usando menos tokens y menos memoria SIN perder operatividad — p. ej. «esta regla quedó larguísima, comprímela» o «aplica la compresión a esta actualización». NO usar para resumir entregables para Sergio (rigen sus formatos de entrega) ni para acortar textos que él debe leer o aprobar.
 
 ## La regla (orden de Sergio, 2026-11-29)
@@ -28,7 +30,7 @@ Toda actualización dispara una pasada de compresión sobre los textos que toca:
 Los precedentes íntegros (Optimízate 2026-11-27 · el asiento compacto 2026-11-29 · redundancia por diseño 2026-11-27) viven en `anexos/precedentes.md` de esta skill; la redundancia por diseño además rige en el §Límites siguiente.
 ## Límites
 
-- **Redundancia por diseño NO se comprime:** los protocolos primarios viven duplicados en MEMORY.md y SOUL.md porque el runtime inyecta ambos por separado — esa duplicación NO se comprime: sostiene la operatividad en dos superficies independientes. Comprimir sin mirar quién consume cada copia rompe el sistema.
+- **Redundancia por diseño NO se comprime:** los protocolos primarios viven en SOUL.md (texto completo, copia suprema) y en el índice operativo de MEMORY.md, porque el runtime inyecta ambos archivos por separado — esa redundancia NO se comprime: sostiene la operatividad en dos superficies independientes. Comprimir sin mirar quién consume cada copia rompe el sistema.
 - No reemplaza a `token_efficient_flow` (elige la ruta más barata para ejecutar una tarea) ni a `memory_management` (una sola casa por hecho): esta skill gobierna la FORMA de los textos de instrucción al actualizarlos.
 - No gobierna la autoría de skills nuevas: escribir una skill desde cero lo rige `escritura_de_skills`; esta skill es su pasada de compresión sobre lo existente.
 - Ninguna compresión baja un listón, borra un precedente fundacional ni suaviza una prohibición: si el texto corto ya no prohíbe lo que el largo prohibía, no es compresión, es pérdida.
