@@ -1,3 +1,9 @@
+# DEROGADA — resolucion_auditada_de_bloqueos (2026-12-07)
+
+**DEROGADA el 2026-12-07 — fusionada en `protocolo_resolucion_contingencia` (tarea 230, Flujo Delta v1.0.0). NO INVOCAR.** Esta copia del repositorio queda solo como registro histórico; el texto original se conserva intacto debajo.
+
+---
+
 # Resolución auditada de bloqueos — ninguna tarea se queda parada sin alternativa auditada
 
 Cuando una tarea encargada tiene problemas para ejecutarse — un bloqueo, un error repetido, una ruta que no llega — se buscan alternativas para resolver el problema, la resolución propuesta la revisa y audita otra IA (u otras) antes de adoptarla, y solo si ni aun así aparece una solución idónea se consulta a Sergio, siempre indicándole las soluciones posibles — p. ej. «la tarea chocó con X, ¿qué hacemos?» o «esto no sale por la ruta normal». NO usar para el juicio de entregables (rige `arbitro_universal`) ni para la cuota de un proveedor (rige `provider_quota_contingency_ladder`).
